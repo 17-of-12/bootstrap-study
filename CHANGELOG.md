@@ -13,6 +13,22 @@ Two rules, and they are the only ones:
    and new evidence land as ordinary commits. Numbers moving, a claim being withdrawn, or a
    correction to something already published get a version.
 
+## v2.3 — 2026-12-05
+
+The operator corrected the reading of the turn series, and the correction is in the text: the fall
+reflects a change in working mode — the daily operation of the site was handed over, and anything
+that needed doing became at most a single chat request — not a reduced need for oversight. Both
+readings produce the same curve and the store separates neither.
+
+The section now also names the shape of the thing, which is more useful than the curve: paired
+construction (the build phase), delegated operation (the estate now), and self-initiating operation
+(never so far). The third mode is the one the study has no evidence for, and the absence shows up in
+section 8 — the outage narrative begins with the operator noticing. A delegated estate whose
+failures are still found by its owner is hands-off, not autonomous.
+
+Two fields would turn this into a measurement: wall-clock per run and per session, and
+`first_detector` on every incident. The second decides whether the third mode has been reached.
+
 ## v2.2 — 2026-12-05
 
 Section 10 gains the one gap the reviews kept returning to: what human supervision cost. It states

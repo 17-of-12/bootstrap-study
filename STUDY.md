@@ -683,17 +683,36 @@ with this estate — measured as turns in the controller's chat store — fell f
 week during the build phase to roughly `90` per week afterwards, while commit volume peaked at
 `153` in the transition week. The series is real and the decomposition is unambiguous: almost every
 operator turn in the store belongs to a conversation about this estate, so the fall is not attention
-moving to another project inside the same record. It does not follow that supervision became
-unnecessary. The decline begins exactly when the largest build phase ends, the store records no
-durations, and substantial work in the same weeks — including the four review rounds that produced
-this revision — happened in sessions the store does not contain. The honest reading is that
-interaction fell and the cause cannot be separated from project scope with what was recorded, so
-this study makes no claim about human hours or cost.
+moving to another project inside the same record.
 
-Making that claim needs a wall-clock field per run and per operator session, recorded as the work
-happens. That is the first change to make before the next window, because a message count cannot be
-converted into effort after the fact, and a study that reports a decline it cannot attribute has
-repeated the error section 6.1 exists to prevent.
+The operator's account, offered here as testimony rather than as measurement: the fall reflects a
+change in working mode, not a reduced need for oversight. After the build phase the daily operation
+of the site was handed over, and anything that needed doing became at most a single chat request.
+Both readings — less supervision needed, and less collaboration happening — produce the same curve,
+and the store cannot separate them. It cannot even measure effort in either reading: one request
+that triggers a three-hour autonomous run costs a single turn, while an afternoon of working
+alongside the agent costs fifty. Turn count measures the *shape* of the relationship, not its price.
+
+What that shape is can be named, and it is the more useful finding. Three modes appear across the
+window, and only the first two are in the data at all:
+
+| mode | who initiates | when |
+|---|---|---|
+| paired construction | the operator, continuously | the build phase, `2026-09` to `2026-10` |
+| delegated operation | the operator, occasionally | after the handover; the estate is here now |
+| self-initiating operation | the estate | never, so far |
+
+The third mode is the one this study has no evidence for, and the absence is visible in section 8:
+the outage narrative begins with the operator noticing that the site was down. A delegated estate
+whose failures are still discovered by its owner is hands-off, not autonomous, and the difference
+between those words is the subject of the follow-up.
+
+Making it a measurement needs two things the estate does not record: a wall-clock field per run and
+per operator session, and a `first_detector` field on every incident — agent or human. The second is
+the one that decides whether the third mode has been reached, because an estate that finds its own
+outages needs no request to begin work. Both must be captured as the work happens; a message count
+cannot be converted into effort after the fact, and a study that reports a decline it cannot
+attribute has repeated the error section 6.1 exists to prevent.
 
 ---
 
