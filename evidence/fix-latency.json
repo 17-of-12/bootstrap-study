@@ -1,0 +1,1384 @@
+{
+ "method": "a finding is matched to the first later commit that touches the same file basename and addresses the same category (category keyword in the subject, or any commit for logic_bug)",
+ "matched": 228,
+ "distinct": 262,
+ "median_days": 0.0,
+ "mean_days": 0.82,
+ "same_or_next_day": 195,
+ "max_days": 11,
+ "area": {
+  "portal_site": 158,
+  "meetings": 50,
+  "tests": 20
+ },
+ "pairs": [
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-28"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-28"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-28"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-28"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/tests/test-meeting-page-routes.js",
+   "fixed": "2026-10-28"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/admin.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 2,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 2,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/docs-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 5,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/forum.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 6,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/meeting-admin.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 6,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/meeting-admin.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 1,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 6,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/services/calendar-ics.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 2,
+   "cat": "god_object",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 5,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/services/forum.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 2,
+   "cat": "god_object",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/app.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/config.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/accounts.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/routes/admin.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/routes/agent-admin.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/routes/agent.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/blog-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/blog-api.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/blog.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/docs-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/docs.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/forum-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/forum.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/join.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/meeting-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/meeting-page.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/skills.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/ticket-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/tickets.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/mail-poller.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/mail-poller.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/public/js/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/routes/agent-admin.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/routes/blog-admin.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/routes/blog-admin.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/routes/blog.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 2,
+   "cat": "long_function",
+   "file": "portal/src/routes/docs-app.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/routes/meeting-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 2,
+   "cat": "inline_duplication",
+   "file": "portal/src/services/agent.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/services/calendar-ics.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/license.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/lifecycle.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/services/live-transcript.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/mail/smtp.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/mail/smtp.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 1,
+   "cat": "long_function",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-admin-account.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-admin-account.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-admin-g.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-chat-dm.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-chat-dm.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-chat-dm.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-chat-dm.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-chat-phase1.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-chat-presence.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 2,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-docs-admin.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/blog-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/docs-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 5,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/meeting-admin.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 5,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/meeting-admin.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/ticket-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-10-29"
+  },
+  {
+   "days": 5,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/license.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/agent.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/agent.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/routes/meeting-page.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/meeting-page.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/meeting-page.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/routes/ticket-admin.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/live-transcript.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-accounts.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-admin-api.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-imap-client.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-meeting-embed-layout.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/accounts.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 4,
+   "cat": "leaked_internal",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 4,
+   "cat": "leaked_internal",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 11,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "god_object",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/admin.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/admin.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/lifecycle.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail-poller.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/tests/_raw-span.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-admin-api.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 2,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/agent.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 0,
+   "cat": "god_object",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-10-31"
+  },
+  {
+   "days": 3,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/live-transcript.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 4,
+   "cat": "logic_bug",
+   "file": "portal/src/middleware/rate-limit.js",
+   "fixed": "2026-11-05"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/forum.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/forum.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "long_function",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/forum.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/src/services/meeting-end-work.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-meeting-end-work.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "src/services/agent.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "src/services/chat.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "src/services/chat.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "src/services/meeting-end-work.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "missing_module_boundary",
+   "file": "src/services/meetings.js",
+   "fixed": "2026-11-01"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/middleware/session.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "xss",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/license.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meeting-end-work.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 6,
+   "cat": "logic_bug",
+   "file": "portal/tests/test-integration-meeting-invite-chain.js",
+   "fixed": "2026-11-08"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meeting-end-work.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/tests/test-meeting-page-routes.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/forum.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/services/forum.js",
+   "fixed": "2026-11-02"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/tests/test-chat-phase1.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/agent.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meeting-end-work.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/live-transcript.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "god_object",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/license.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/live-transcript.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-03"
+  },
+  {
+   "days": 5,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-08"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/lifecycle.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/auth.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-04"
+  },
+  {
+   "days": 2,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 2,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 3,
+   "cat": "god_object",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-07"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/blog-api.js",
+   "fixed": "2026-11-05"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-05"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/lifecycle.js",
+   "fixed": "2026-11-05"
+  },
+  {
+   "days": 1,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 5,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/services/blog.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/chat.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "broken_contract",
+   "file": "portal/src/services/live-transcript.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/routes/chat.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/mail/imap.js",
+   "fixed": "2026-11-06"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/meetings.js",
+   "fixed": "2026-11-08"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-08"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-08"
+  },
+  {
+   "days": 0,
+   "cat": "copy_paste",
+   "file": "portal/tests/test-integration-end-work-journey.js",
+   "fixed": "2026-11-09"
+  },
+  {
+   "days": 1,
+   "cat": "missing_boundary",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-09"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-09"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "missing_module_boundary",
+   "file": "portal/src/services/docs.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 0,
+   "cat": "architecture",
+   "file": "portal/src/services/notify.js",
+   "fixed": "2026-11-10"
+  },
+  {
+   "days": 4,
+   "cat": "dependency_direction_violation",
+   "file": "portal/src/services/calendar-ics.js",
+   "fixed": "2026-11-15"
+  },
+  {
+   "days": 1,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-integration-dst-guest-journey.js",
+   "fixed": "2026-11-13"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/tests/test-integration-dst-guest-journey.js",
+   "fixed": "2026-11-12"
+  },
+  {
+   "days": 0,
+   "cat": "integration_test",
+   "file": "",
+   "fixed": "2026-11-13"
+  },
+  {
+   "days": 2,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/calendar-ics.js",
+   "fixed": "2026-11-15"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/calendar-ics.js",
+   "fixed": "2026-11-15"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/services/oidc.js",
+   "fixed": "2026-11-15"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/meeting-files.js",
+   "fixed": "2026-11-16"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/services/meeting-files.js",
+   "fixed": "2026-11-16"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/tests/test-integration-dst-guest-join.js",
+   "fixed": "2026-11-18"
+  },
+  {
+   "days": 4,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "fixed": "2026-11-23"
+  },
+  {
+   "days": 4,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "fixed": "2026-11-23"
+  },
+  {
+   "days": 4,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "fixed": "2026-11-23"
+  },
+  {
+   "days": 9,
+   "cat": "architecture",
+   "file": "portal/src/middleware/admin-gate.js",
+   "fixed": "2026-11-30"
+  },
+  {
+   "days": 0,
+   "cat": "leaked_internal",
+   "file": "portal/src/routes/blog-admin.js",
+   "fixed": "2026-11-24"
+  },
+  {
+   "days": 0,
+   "cat": "architecture",
+   "file": "portal/src/middleware/admin-gate.js",
+   "fixed": "2026-11-30"
+  },
+  {
+   "days": 0,
+   "cat": "logic_bug",
+   "file": "portal/src/routes/agent-admin.js",
+   "fixed": "2026-12-01"
+  },
+  {
+   "days": 0,
+   "cat": "inline_duplication",
+   "file": "portal/tests/test-integration-d4-window-parity.js",
+   "fixed": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "schema": "research-gate/measurements/1",
+ "_doc": [
+  "Raw fields are transcribed by build-registries.py from the receipt files in evidence/, so a derivation is re-checked against that transcript on every run. The receipt digest proves the file did not change; it does not prove the transcript is faithful, which is why the transcript is generated and not typed."
+ ],
+ "blocks": [
+  {
+   "block": "nightly-reviews",
+   "title": "Nightly code reviews of the 17of12 estate",
+   "receipt": "r.reviews17",
+   "raw": {
+    "functional": 38,
+    "arch": 35,
+    "nights": 38,
+    "findings": 313,
+    "admitted": 38,
+    "completed": 69,
+    "degraded": 4
+   },
+   "numbers": [
+    {
+     "id": "rev.dispatches",
+     "value": 73,
+     "derivation": "raw.functional + raw.arch",
+     "renders": [
+      "73"
+     ],
+     "unit": "dispatches",
+     "context": "nightly review runs, 2026-10-28 to 2026-12-04",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.nights",
+     "value": 38,
+     "derivation": "raw.nights",
+     "renders": [
+      "38"
+     ],
+     "unit": "nights",
+     "context": "distinct calendar days with at least one review",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.findings",
+     "value": 313,
+     "derivation": "raw.findings",
+     "renders": [
+      "313"
+     ],
+     "unit": "findings",
+     "context": "sum of findings arrays over all runs",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.admitted",
+     "value": 38,
+     "derivation": "raw.admitted",
+     "renders": [
+      "38"
+     ],
+     "unit": "findings",
+     "context": "findings admitted to the repair queue",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.completed",
+     "value": 69,
+     "derivation": "raw.completed",
+     "renders": [
+      "69"
+     ],
+     "unit": "runs",
+     "context": "runs that completed without degradation",
+     "receipt": "r.reviews17"
+    }
+   ]
+  },
+  {
+   "block": "review-duration",
+   "title": "Wall-clock duration of a review dispatch",
+   "receipt": "r.reviews17",
+   "raw": {
+    "n": 73,
+    "total_min": 643.0,
+    "median": 5.3,
+    "max": 39.5,
+    "mean": 8.81
+   },
+   "numbers": [
+    {
+     "id": "rev.avg_minutes",
+     "value": 8.8,
+     "derivation": "round(raw.total_min / raw.n, 1)",
+     "renders": [
+      "8.8"
+     ],
+     "unit": "minutes",
+     "context": "created_at to completed_at, all runs with both stamps",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.median_minutes",
+     "value": 5.3,
+     "derivation": "raw.median",
+     "renders": [
+      "5.3"
+     ],
+     "unit": "minutes",
+     "context": "median over the same set",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.max_minutes",
+     "value": 39.5,
+     "derivation": "raw.max",
+     "renders": [
+      "39.5"
+     ],
+     "unit": "minutes",
+     "context": "longest single review",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "rev.total_hours",
+     "value": 10.7,
+     "derivation": "round(raw.total_min / 60, 1)",
+     "renders": [
+      "10.7"
+     ],
+     "unit": "hours",
+     "context": "total review wall-clock over the study",
+     "receipt": "r.reviews17"
+    }
+   ]
+  },
+  {
+   "block": "finding-taxonomy",
+   "title": "Findings by detector category",
+   "receipt": "r.reviews17",
+   "raw": {
+    "logic_bug": 75,
+    "long_function": 65,
+    "inline_duplication": 58,
+    "leaked_internal": 44,
+    "missing_boundary": 30,
+    "whitelist_stale": 12,
+    "god_object": 9,
+    "missing_module_boundary": 9,
+    "architecture": 4,
+    "broken_contract": 3,
+    "xss": 1,
+    "total": 313
+   },
+   "numbers": [
+    {
+     "id": "cat.logic_bug",
+     "value": 75,
+     "derivation": "raw.logic_bug",
+     "renders": [
+      "75"
+     ],
+     "unit": "findings",
+     "context": "category logic_bug",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.long_function",
+     "value": 65,
+     "derivation": "raw.long_function",
+     "renders": [
+      "65"
+     ],
+     "unit": "findings",
+     "context": "category long_function",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.inline_duplication",
+     "value": 58,
+     "derivation": "raw.inline_duplication",
+     "renders": [
+      "58"
+     ],
+     "unit": "findings",
+     "context": "category inline_duplication",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.leaked_internal",
+     "value": 44,
+     "derivation": "raw.leaked_internal",
+     "renders": [
+      "44"
+     ],
+     "unit": "findings",
+     "context": "category leaked_internal",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.missing_boundary",
+     "value": 30,
+     "derivation": "raw.missing_boundary",
+     "renders": [
+      "30"
+     ],
+     "unit": "findings",
+     "context": "category missing_boundary",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.whitelist_stale",
+     "value": 12,
+     "derivation": "raw.whitelist_stale",
+     "renders": [
+      "12"
+     ],
+     "unit": "findings",
+     "context": "category whitelist_stale",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.god_object",
+     "value": 9,
+     "derivation": "raw.god_object",
+     "renders": [
+      "9"
+     ],
+     "unit": "findings",
+     "context": "category god_object",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.missing_module_boundary",
+     "value": 9,
+     "derivation": "raw.missing_module_boundary",
+     "renders": [
+      "9"
+     ],
+     "unit": "findings",
+     "context": "category missing_module_boundary",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.architecture",
+     "value": 4,
+     "derivation": "raw.architecture",
+     "renders": [
+      "4"
+     ],
+     "unit": "findings",
+     "context": "category architecture",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.broken_contract",
+     "value": 3,
+     "derivation": "raw.broken_contract",
+     "renders": [
+      "3"
+     ],
+     "unit": "findings",
+     "context": "category broken_contract",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.xss",
+     "value": 1,
+     "derivation": "raw.xss",
+     "renders": [
+      "1"
+     ],
+     "unit": "findings",
+     "context": "category xss",
+     "receipt": "r.reviews17"
+    },
+    {
+     "id": "cat.top4_share",
+     "value": 77.3,
+     "derivation": "round(100 * (raw.logic_bug + raw.long_function + raw.inline_duplication + raw.leaked_internal) / raw.total, 1)",
+     "renders": [
+      "77"
+     ],
+     "unit": "percent",
+     "context": "share of all findings from the four largest detectors, printed rounded",
+     "receipt": "r.reviews17"
+    }
+   ]
+  },
+  {
+   "block": "loop-closure",
+   "title": "Does a finding stay fixed?",
+   "receipt": "r.latency",
+   "raw": {
+    "distinct": 262,
+    "once": 224,
+    "matched": 228,
+    "median_days": 0.0,
+    "same_or_next": 195,
+    "max_days": 11,
+    "meetings": 50,
+    "portal": 158,
+    "tests": 20
+   },
+   "numbers": [
+    {
+     "id": "loop.distinct",
+     "value": 262,
+     "derivation": "raw.distinct",
+     "renders": [
+      "262"
+     ],
+     "unit": "signatures",
+     "context": "distinct (file, category, description) signatures over all runs",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.once",
+     "value": 224,
+     "derivation": "raw.once",
+     "renders": [
+      "224"
+     ],
+     "unit": "signatures",
+     "context": "signatures raised in exactly one review run",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.matched",
+     "value": 228,
+     "derivation": "raw.matched",
+     "renders": [
+      "228"
+     ],
+     "unit": "signatures",
+     "context": "signatures with a later commit touching the same file and category",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.median_days",
+     "value": 0,
+     "derivation": "raw.median_days",
+     "renders": [
+      "0"
+     ],
+     "unit": "days",
+     "context": "detection to matching fix commit",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.same_or_next",
+     "value": 195,
+     "derivation": "raw.same_or_next",
+     "renders": [
+      "195"
+     ],
+     "unit": "signatures",
+     "context": "fixed within one calendar day of detection",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.max_days",
+     "value": 11,
+     "derivation": "raw.max_days",
+     "renders": [
+      "11"
+     ],
+     "unit": "days",
+     "context": "longest detection-to-fix tail",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.meetings",
+     "value": 50,
+     "derivation": "raw.meetings",
+     "renders": [
+      "50"
+     ],
+     "unit": "signatures",
+     "context": "matched findings in the meeting platform",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.portal",
+     "value": 158,
+     "derivation": "raw.portal",
+     "renders": [
+      "158"
+     ],
+     "unit": "signatures",
+     "context": "matched findings in the portal and site",
+     "receipt": "r.latency"
+    },
+    {
+     "id": "loop.tests",
+     "value": 20,
+     "derivation": "raw.tests",
+     "renders": [
+      "20"
+     ],
+     "unit": "signatures",
+     "context": "matched findings in test files",
+     "receipt": "r.latency"
+    }
+   ]
+  },
+  {
+   "block": "commit-attribution",
+   "title": "Commits and their attribution",
+   "receipt": "r.metrics",
+   "raw": {
+    "commit_count": 409,
+    "commits_citing_review": 111,
+    "commits_citing_code_audit": 61,
+    "commits_citing_code_review": 48
+   },
+   "numbers": [
+    {
+     "id": "git.total",
+     "value": 409,
+     "derivation": "raw.commit_count",
+     "renders": [
+      "409"
+     ],
+     "unit": "commits",
+     "context": "git rev-list --count HEAD",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "git.citing",
+     "value": 111,
+     "derivation": "raw.commits_citing_review",
+     "renders": [
+      "111"
+     ],
+     "unit": "commits",
+     "context": "subjects citing code-audit, code-review or the nightly scan",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "git.share",
+     "value": 27.1,
+     "derivation": "round(100 * raw.commits_citing_review / raw.commit_count, 1)",
+     "renders": [
+      "27"
+     ],
+     "unit": "percent",
+     "context": "printed rounded",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "git.code_audit",
+     "value": 61,
+     "derivation": "raw.commits_citing_code_audit",
+     "renders": [
+      "61"
+     ],
+     "unit": "commits",
+     "context": "subjects citing code-audit",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "git.code_review",
+     "value": 48,
+     "derivation": "raw.commits_citing_code_review",
+     "renders": [
+      "48"
+     ],
+     "unit": "commits",
+     "context": "subjects citing a code-review category",
+     "receipt": "r.metrics"
+    }
+   ]
+  },
+  {
+   "block": "commit-files",
+   "title": "What the review-driven commits touched",
+   "receipt": "r.git",
+   "raw": {
+    "citing": 111,
+    "tests": 93,
+    "services": 58,
+    "routes": 30,
+    "scripts": 10,
+    "nightly_only": 2
+   },
+   "numbers": [
+    {
+     "id": "gitf.tests",
+     "value": 93,
+     "derivation": "raw.tests",
+     "renders": [
+      "93"
+     ],
+     "unit": "commits",
+     "context": "review-driven commits that also modified a test file; attested \u2014 the rule is rule-sensitive, see bin/recount-commit-files.py",
+     "receipt": "r.git"
+    },
+    {
+     "id": "gitf.services",
+     "value": 58,
+     "derivation": "raw.services",
+     "renders": [
+      "58"
+     ],
+     "unit": "commits",
+     "context": "review-driven commits touching portal/src/services; attested, same caveat",
+     "receipt": "r.git"
+    },
+    {
+     "id": "gitf.routes",
+     "value": 30,
+     "derivation": "raw.routes",
+     "renders": [
+      "30"
+     ],
+     "unit": "commits",
+     "context": "review-driven commits touching portal/src/routes",
+     "receipt": "r.git"
+    },
+    {
+     "id": "gitf.scripts",
+     "value": 10,
+     "derivation": "raw.scripts",
+     "renders": [
+      "10"
+     ],
+     "unit": "commits",
+     "context": "review-driven commits touching a host script",
+     "receipt": "r.git"
+    }
+   ]
+  },
+  {
+   "block": "repo-scale",
+   "title": "Size of the codebase under test",
+   "receipt": "r.metrics",
+   "raw": {
+    "src": 34621,
+    "test": 33375,
+    "test_files": 140,
+    "migrations": 22,
+    "modules": 68,
+    "orig_bytes": 35403
+   },
+   "numbers": [
+    {
+     "id": "repo.src_lines",
+     "value": 34621,
+     "derivation": "raw.src",
+     "renders": [
+      "34,621"
+     ],
+     "unit": "lines",
+     "context": "portal src, lib, views and public",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "repo.test_lines",
+     "value": 33375,
+     "derivation": "raw.test",
+     "renders": [
+      "33,375"
+     ],
+     "unit": "lines",
+     "context": "portal/tests JS",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "repo.test_files",
+     "value": 140,
+     "derivation": "raw.test_files",
+     "renders": [
+      "140"
+     ],
+     "unit": "files",
+     "context": "test-*.js under portal/tests",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "repo.migrations",
+     "value": 22,
+     "derivation": "raw.migrations",
+     "renders": [
+      "22"
+     ],
+     "unit": "migrations",
+     "context": "portal/db/migrations",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "repo.modules",
+     "value": 68,
+     "derivation": "raw.modules",
+     "renders": [
+      "68"
+     ],
+     "unit": "modules",
+     "context": "route and service modules",
+     "receipt": "r.metrics"
+    },
+    {
+     "id": "repo.orig_bytes",
+     "value": 35403,
+     "derivation": "raw.orig_bytes",
+     "renders": [
+      "35,403"
+     ],
+     "unit": "bytes",
+     "context": "the single static index.html the project started from",
+     "receipt": "r.metrics"
+    }
+   ]
+  },
+  {
+   "block": "suite-state",
+   "title": "Test suite state at the last nightly scan",
+   "receipt": "r.nightly",
+   "raw": {
+    "tests": 1134,
+    "fail": 0,
+    "files": 139,
+    "entries": 30
+   },
+   "numbers": [
+    {
+     "id": "suite.tests",
+     "value": 1134,
+     "derivation": "raw.tests",
+     "renders": [
+      "1,134"
+     ],
+     "unit": "tests",
+     "context": "node --test total in the last recorded platform scan",
+     "receipt": "r.nightly"
+    },
+    {
+     "id": "suite.fail",
+     "value": 0,
+     "derivation": "raw.fail",
+     "renders": [
+      "0"
+     ],
+     "unit": "tests",
+     "context": "failures in the same scan",
+     "receipt": "r.nightly"
+    }
+   ]
+  },
+  {
+   "block": "webhost",
+   "title": "The webhost at capture time",
+   "receipt": "r.webhost",
+   "raw": {
+    "containers": 26,
+    "units": 9,
+    "tables": 81,
+    "migrations": 22,
+    "hosts": 6
+   },
+   "numbers": [
+    {
+     "id": "wh.containers",
+     "value": 26,
+     "derivation": "raw.containers",
+     "renders": [
+      "26"
+     ],
+     "unit": "containers",
+     "context": "docker ps on the webhost",
+     "receipt": "r.webhost"
+    },
+    {
+     "id": "wh.units",
+     "value": 9,
+     "derivation": "raw.units",
+     "renders": [
+      "9"
+     ],
+     "unit": "units",
+     "context": "project systemd units on the webhost",
+     "receipt": "r.webhost"
+    },
+    {
+     "id": "wh.tables",
+     "value": 81,
+     "derivation": "raw.tables",
+     "renders": [
+      "81"
+     ],
+     "unit": "tables",
+     "context": "sqlite_master table count in the live portal database",
+     "receipt": "r.webhost"
+    },
+    {
+     "id": "wh.migrations",
+     "value": 22,
+     "derivation": "raw.migrations",
+     "renders": [
+      "22"
+     ],
+     "unit": "migrations",
+     "context": "schema_migrations rows in the live database",
+     "receipt": "r.webhost"
+    }
+   ]
+  },
+  {
+   "block": "live-endpoints",
+   "title": "Public hosts answering at capture time",
+   "receipt": "r.live",
+   "raw": {
+    "hosts": 6,
+    "ok": 6
+   },
+   "numbers": [
+    {
+     "id": "live.hosts",
+     "value": 6,
+     "derivation": "raw.hosts",
+     "renders": [
+      "6"
+     ],
+     "unit": "hosts",
+     "context": "public hostnames probed",
+     "receipt": "r.live"
+    },
+    {
+     "id": "live.ok",
+     "value": 6,
+     "derivation": "raw.ok",
+     "renders": [
+      "6"
+     ],
+     "unit": "hosts",
+     "context": "hostnames answering 200",
+     "receipt": "r.live"
+    }
+   ]
+  },
+  {
+   "block": "controller-reviews",
+   "title": "The same machinery on the controller codebase",
+   "receipt": "r.pidispatch",
+   "raw": {
+    "reviews": 188,
+    "findings": 8116,
+    "admitted": 1172,
+    "resolved": 1848,
+    "filed": 4342,
+    "median": 30.0
+   },
+   "numbers": [
+    {
+     "id": "pd.reviews",
+     "value": 188,
+     "derivation": "raw.reviews",
+     "renders": [
+      "188"
+     ],
+     "unit": "reviews",
+     "context": "completed reviews, target pi-dispatch",
+     "receipt": "r.pidispatch"
+    },
+    {
+     "id": "pd.findings",
+     "value": 8116,
+     "derivation": "raw.findings",
+     "renders": [
+      "8,116"
+     ],
+     "unit": "findings",
+     "context": "findings raised",
+     "receipt": "r.pidispatch"
+    },
+    {
+     "id": "pd.admitted",
+     "value": 1172,
+     "derivation": "raw.admitted",
+     "renders": [
+      "1,172"
+     ],
+     "unit": "findings",
+     "context": "admitted for repair",
+     "receipt": "r.pidispatch"
+    },
+    {
+     "id": "pd.resolved",
+     "value": 1848,
+     "derivation": "raw.resolved",
+     "renders": [
+      "1,848"
+     ],
+     "unit": "investigations",
+     "context": "code-audit investigations resolved",
+     "receipt": "r.pidispatch"
+    },
+    {
+     "id": "pd.filed",
+     "value": 4342,
+     "derivation": "raw.filed",
+     "renders": [
+      "4,342"
+     ],
+     "unit": "investigations",
+     "context": "code-audit investigations filed",
+     "receipt": "r.pidispatch"
+    },
+    {
+     "id": "pd.median_minutes",
+     "value": 30,
+     "derivation": "raw.median",
+     "renders": [
+      "30"
+     ],
+     "unit": "minutes",
+     "context": "median review duration on the controller",
+     "receipt": "r.pidispatch"
+    }
+   ]
+  }
+ ]
+}

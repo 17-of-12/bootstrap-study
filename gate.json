@@ -1,0 +1,24 @@
+{
+ "schema": "research-gate/1",
+ "id": "17of12-bootstrap",
+ "title": "Bootstrapping 17 of 12 with autonomous agents \u2014 a process and code-quality study",
+ "revision": 1,
+ "layers": [
+  "schema",
+  "provenance",
+  "measurements",
+  "claims",
+  "rendering",
+  "hygiene"
+ ],
+ "registries": {
+  "receipts": "data/receipts.json",
+  "measurements": "data/measurements.json",
+  "claims": "data/claims.json",
+  "renderings": "data/renderings.json",
+  "hygiene": "data/hygiene.json"
+ },
+ "renderings": {
+  "study": "STUDY.md"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "research-gate/hygiene/1",
+ "_doc": [
+  "Patterns the published tree must not contain, written so that the registry itself names no private value. A published forbid list discloses the literals it names: a rule forbidding a customer mailbox publishes the mailbox. So this file holds only shape rules, and the specific values live in a private file outside the tree, declared under private_forbid.",
+  "This is the correction to the first version of this registry, which listed the real address, the operator's domain and the app identifiers directly, and which allowlisted a redaction script that carried the customer mailboxes verbatim. Both were published on 2026-12-04 and withdrawn the same day.",
+  "Scanned over the whole tree, not just the renderings: the receipts are published, so they are part of the surface.",
+  "There is no `allow` list. An exemption is how the first version of this registry let a redaction script through: the file that names the values it forbids was the one file excused from the check. A publication that cannot pass without excusing a file has a file to fix."
+ ],
+ "forbid": [
+  {
+   "id": "private-address",
+   "pattern": "\\b(?:10|192\\.168|172\\.(?:1[6-9]|2\\d|3[01]))\\.\\d{1,3}\\.\\d{1,3}(\\.\\d{1,3})?\\b",
+   "why": "RFC1918 addresses are internal topology; the study substitutes documentation ranges and should never carry a live one"
+  },
+  {
+   "id": "consumer-mailbox",
+   "pattern": "@(?:gmail|googlemail|outlook|hotmail|yahoo|icloud|protonmail|chatxbt)\\.[a-z]{2,}",
+   "why": "consumer mailbox domains mean a third party's address; a published study quotes none, and the substitution map maps them to example.com"
+  },
+  {
+   "id": "home-directory-path",
+   "pattern": "/home/(?!operator|build)[a-z][a-z0-9_-]{2,}/",
+   "why": "an absolute home path names an account; the tree uses role names and the operator/build placeholders"
+  },
+  {
+   "id": "gh-app-client-id",
+   "pattern": "\\bIv(?:1|23)\\.[0-9A-Za-z]{10,}|\\bIv23li[0-9A-Za-z]{10,}",
+   "why": "a GitHub App client id is an identifier a published study never needs"
+  },
+  {
+   "id": "credential-shape",
+   "pattern": "\\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|agk_[A-Za-z0-9]{12,}|isk_[A-Za-z0-9]{12,}|svk_[A-Za-z0-9]{12,}|mts_[A-Za-z0-9]{12,}|sk-[A-Za-z0-9]{20,})\\b",
+   "why": "the shapes of the tokens this estate issues and consumes; a study never needs one"
+  },
+  {
+   "id": "private-key-block",
+   "pattern": "-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----",
+   "why": "no key material of any kind belongs in a published tree"
+  },
+  {
+   "id": "bearer-token",
+   "pattern": "\\beyJ[A-Za-z0-9_-]{16,}\\.[A-Za-z0-9_-]{16,}\\.",
+   "why": "a JWT in a tree is a live credential or a transcript of one; both are removable"
+  }
+ ],
+ "private_forbid": {
+  "path": "~/.config/17of12/bootstrap-study-disclosure.json",
+  "why": "the specific values this study must never publish: the deployment address, the operator's domain and account, the build host, the app identifiers, and three customer mailbox addresses. Held outside the tree so the rule list is not itself the disclosure; the layer reads it locally and reports a match without printing what it matched."
+ },
+ "scan": [
+  "renderings",
+  "receipts",
+  "globs"
+ ],
+ "globs": [
+  "**/*.md",
+  "**/*.json",
+  "**/*.jsonl",
+  "**/*.txt",
+  "**/*.tsv",
+  "**/*.py"
+ ]
+}

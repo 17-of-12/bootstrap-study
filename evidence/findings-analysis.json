@@ -1,0 +1,1842 @@
+{
+ "generated": "2026-12-04",
+ "method": "distinct signature = (file, category, first 60 chars of description); occurrence = one nightly review run that raised it",
+ "distinct": 262,
+ "appeared_once": 224,
+ "findings": [
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "logic_bug",
+   "description": "sleep(3000) after `sudo systemctl stop jmr` is not awaited, ",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "logic_bug",
+   "description": "sleep(1500) before reading the feeder log head (line 259) is",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "logic_bug",
+   "description": "sshVps(cmd, 180000) passes a bare number as the second argum",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "logic_bug",
+   "description": "In p8PostState() the poll loop's sleep(6000) is never awaite",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-meeting-page-routes.js",
+   "category": "logic_bug",
+   "description": "readUntil releases the reader lock in the catch block and th",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/admin.js",
+   "category": "missing_boundary",
+   "description": "registerAdminRoutes (header at admin.js:47, spans lines 47-8",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "missing_boundary",
+   "description": "registerChatRoutes (header at chat.js:190, spans lines 190-1",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/docs-admin.js",
+   "category": "missing_boundary",
+   "description": "registerDocsAdminRoutes (header at docs-admin.js:70, spans l",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/forum.js",
+   "category": "missing_boundary",
+   "description": "registerForumRoutes (header at forum.js:21, spans lines 21-6",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "missing_boundary",
+   "description": "registerMeetingAdminRoutes (header at meeting-admin.js:56, s",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "missing_boundary",
+   "description": "Transcript/speakers document parsing and normalization lives",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/admin-auth.js",
+   "category": "leaked_internal",
+   "description": "Verified against the export block: line 59 'export function ",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "missing_module_boundary",
+   "description": "Generic markdown utilities slugify (blog.js:43), stripMarkdo",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/calendar-ics.js",
+   "category": "missing_module_boundary",
+   "description": "The standalone CalDAV ICS service imports 5 pure ICS/tz help",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "god_object",
+   "description": "services/chat.js (1605 LOC, 70+ exports) is the largest serv",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/forum.js",
+   "category": "missing_module_boundary",
+   "description": "ftsQuery (export at forum.js:835) is a generic SQLite FTS5 m",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "god_object",
+   "description": "meetings.js (1368 LOC, 40+ exports) spans at least four sepa",
+   "first_seen": "2026-10-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "category": "long_function",
+   "description": "Function \"p0Mechanics\" spans 195 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "category": "long_function",
+   "description": "Function \"p3p4p5LiveRun\" spans 332 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "category": "long_function",
+   "description": "Function \"p7AssertAbx\" spans 136 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "category": "long_function",
+   "description": "Function \"p7Assert\" spans 177 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "logic_bug",
+   "description": "C.title is embedded in SQLite SQL using JSON.stringify, prod",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "logic_bug",
+   "description": "The remote command passed to sshVps is wrapped with JSON.str",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/app.js",
+   "category": "long_function",
+   "description": "Function \"createApp\" spans 152 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/config.js",
+   "category": "long_function",
+   "description": "Function \"loadConfig\" spans 179 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/accounts.js",
+   "category": "long_function",
+   "description": "Function \"registerAccountRoutes\" spans 135 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/admin.js",
+   "category": "long_function",
+   "description": "Function \"registerAdminRoutes\" spans 760 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/agent-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerAgentAdminRoutes\" spans 200 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/agent.js",
+   "category": "long_function",
+   "description": "Function \"registerAgentRoutes\" spans 196 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "long_function",
+   "description": "Function \"registerAuthRoutes\" spans 163 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/blog-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerBlogAdminRoutes\" spans 316 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog-api.js",
+   "category": "long_function",
+   "description": "Function \"registerBlogApiRoutes\" spans 129 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog.js",
+   "category": "long_function",
+   "description": "Function \"registerBlogPublicRoutes\" spans 163 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "long_function",
+   "description": "Function \"createChatHub\" spans 160 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "long_function",
+   "description": "Function \"registerChatRoutes\" spans 939 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/docs-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerDocsAdminRoutes\" spans 576 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/docs.js",
+   "category": "long_function",
+   "description": "Function \"registerDocsPublicRoutes\" spans 136 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/forum-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerForumAdminRoutes\" spans 178 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/forum.js",
+   "category": "long_function",
+   "description": "Function \"registerForumRoutes\" spans 608 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/join.js",
+   "category": "long_function",
+   "description": "Function \"registerJoinRoutes\" spans 193 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerMeetingAdminRoutes\" spans 709 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-page.js",
+   "category": "long_function",
+   "description": "Function \"registerMeetingPageRoutes\" spans 327 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/skills.js",
+   "category": "long_function",
+   "description": "Function \"registerSkillRoutes\" spans 233 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/ticket-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerTicketAdminRoutes\" spans 154 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/tickets.js",
+   "category": "long_function",
+   "description": "Function \"registerTicketRoutes\" spans 218 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/mail-poller.js",
+   "category": "long_function",
+   "description": "Function \"createMailPoller\" spans 184 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail-poller.js",
+   "category": "long_function",
+   "description": "Function \"pollOnce\" spans 127 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "long_function",
+   "description": "Function \"connectImap\" spans 190 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/public/js/chat.js",
+   "category": "long_function",
+   "description": "Function \"handleWs\" spans 114 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "long_function",
+   "description": "Function \"p4Admit\" spans 102 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/scripts/bot-harness/t2/t2-harness.js",
+   "category": "long_function",
+   "description": "Function \"p5Capture\" spans 105 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/middleware/admin-gate.js",
+   "category": "inline_duplication",
+   "description": "Identical 7-line function body \"requireAdminApiG\" duplicated",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/agent-admin.js",
+   "category": "inline_duplication",
+   "description": "Identical 11-line function body \"safeHandler\" duplicated acr",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog-admin.js",
+   "category": "inline_duplication",
+   "description": "Identical 13-line function body \"parsePostFields\" duplicated",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog-admin.js",
+   "category": "inline_duplication",
+   "description": "Identical 9-line function body \"parsePatchFields\" duplicated",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog.js",
+   "category": "inline_duplication",
+   "description": "Identical 6-line function body (as parsePostTags, parseTags)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/docs-app.js",
+   "category": "long_function",
+   "description": "Function \"registerDocsAppRoutes\" spans 111 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "long_function",
+   "description": "Function \"detailVars\" spans 105 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/agent.js",
+   "category": "inline_duplication",
+   "description": "Identical 6-line function body \"parseScopes\" duplicated acro",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"cleanStatus\" duplicated acro",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"cleanSlugExplicit\" duplicate",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "long_function",
+   "description": "Function \"updatePost\" spans 100 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/calendar-ics.js",
+   "category": "long_function",
+   "description": "Function \"vtimezoneFor\" spans 89 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "long_function",
+   "description": "Function \"resolveChatMentions\" spans 89 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "long_function",
+   "description": "Function \"searchChat\" spans 111 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/license.js",
+   "category": "long_function",
+   "description": "Function \"setInstallStatus\" spans 120 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "long_function",
+   "description": "Function \"applyLifecycleTransition\" spans 109 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/live-transcript.js",
+   "category": "long_function",
+   "description": "Function \"createLiveTranscriptHub\" spans 116 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/mail/smtp.js",
+   "category": "long_function",
+   "description": "Function \"wrap\" spans 88 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/services/mail/smtp.js",
+   "category": "long_function",
+   "description": "Function \"sendMail\" spans 84 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "long_function",
+   "description": "Function \"htmlInvite\" spans 94 lines (> 80)",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-admin-account.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body (as boot, bootstrappedApp) du",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-admin-account.js",
+   "category": "inline_duplication",
+   "description": "Identical 12-line function body \"adminSession\" duplicated ac",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-admin-g.js",
+   "category": "inline_duplication",
+   "description": "Identical 12-line function body \"adminSession\" duplicated ac",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-chat-dm.js",
+   "category": "inline_duplication",
+   "description": "Identical 10-line function body \"boot\" duplicated across 2 f",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-chat-dm.js",
+   "category": "inline_duplication",
+   "description": "Identical 13-line function body \"nextMessage\" duplicated acr",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-chat-dm.js",
+   "category": "inline_duplication",
+   "description": "Identical 7-line function body \"handler\" duplicated across 4",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-chat-dm.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"wsConnect\" duplicated across",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-chat-phase1.js",
+   "category": "inline_duplication",
+   "description": "Identical 6-line function body \"postMessage\" duplicated acro",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-chat-presence.js",
+   "category": "inline_duplication",
+   "description": "Identical 7-line function body \"boot\" duplicated across 2 fi",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-docs-admin.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"boot\" duplicated across 2 fi",
+   "first_seen": "2026-10-29",
+   "occurrences": 2
+  },
+  {
+   "file": "src/services/code-review-false-positives.js",
+   "category": "whitelist_stale",
+   "description": "Whitelist aging lint: 1 false-positive whitelist entry is st",
+   "first_seen": "2026-10-29",
+   "occurrences": 4
+  },
+  {
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "category": "missing_boundary",
+   "description": "p3p4p5LiveRun spans lines 671-1002 (332 lines) \u2014 over 4x the",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog-admin.js",
+   "category": "missing_boundary",
+   "description": "registerBlogAdminRoutes spans lines 171-486 (316 lines) with",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/docs-admin.js",
+   "category": "missing_boundary",
+   "description": "registerDocsAdminRoutes spans lines 70-645 (576 lines, runni",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "missing_boundary",
+   "description": "registerMeetingAdminRoutes spans lines 57-751 (695 of the mo",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "missing_boundary",
+   "description": "Transcript/recording document processing lives in the route ",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/ticket-admin.js",
+   "category": "missing_boundary",
+   "description": "registerTicketAdminRoutes spans lines 21-160 (140 of the mod",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "missing_boundary",
+   "description": "blog.js imports the FTS5 query sanitizer from a sibling serv",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "leaked_internal",
+   "description": "Dead/test-only exports. 'export const BLOG_DEFAULT_BLOG_URL'",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "missing_boundary",
+   "description": "The docs service imports four generic helpers from the sibli",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/license.js",
+   "category": "leaked_internal",
+   "description": "Dead re-export: line 228 'export { deriveLifecycleState };' ",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "leaked_internal",
+   "description": "Dead/test-only exports. 'export { queueLifecycleNotice };' (",
+   "first_seen": "2026-10-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "IMAP literal length {n} is a byte count, but the parser accu",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/agent.js",
+   "category": "logic_bug",
+   "description": "POST /api/v1/agent/forum/threads/:slug/posts looks the threa",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/agent.js",
+   "category": "logic_bug",
+   "description": "agentLimiter runs before guard() in the preHandler arrays, s",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "logic_bug",
+   "description": "The `dm:open` handler calls `chat.isDmParticipant(chat.getDm",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-page.js",
+   "category": "long_function",
+   "description": "Function \"registerMeetingPageRoutes\" spans 404 lines (> 80)",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-page.js",
+   "category": "logic_bug",
+   "description": "The room_name resolution path is documented to support hand-",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-page.js",
+   "category": "logic_bug",
+   "description": "The internal live-push route broadcasts using the raw route ",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/ticket-admin.js",
+   "category": "long_function",
+   "description": "Function \"registerTicketAdminRoutes\" spans 140 lines (> 80)",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/live-transcript.js",
+   "category": "logic_bug",
+   "description": "The empty-room reap check uses r.lastPushMs immediately afte",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "decodeQuotedPrintable converts each =XX escape to String.fro",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "When the socket errors or closes while awaiting the greeting",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "long_function",
+   "description": "Function \"createMeeting\" spans 83 lines (> 80)",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-accounts.js",
+   "category": "inline_duplication",
+   "description": "Identical 13-line function body \"rawSpan\" duplicated across ",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-admin-api.js",
+   "category": "inline_duplication",
+   "description": "Identical 13-line function body \"rawSpan\" duplicated across ",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-imap-client.js",
+   "category": "inline_duplication",
+   "description": "Identical 13-line function body \"rawSpan\" duplicated across ",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-meeting-embed-layout.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"ruleBody\" duplicated across ",
+   "first_seen": "2026-10-30",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/accounts.js",
+   "category": "missing_boundary",
+   "description": "Route-to-route import: accounts.js:15 `import { clearIdentit",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "`export function setIdentityCookie(reply, value)` at auth.js",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "`export function finishCustomerLogin(db, cfg, reply, claims)",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "missing_boundary",
+   "description": "registerChatRoutes (header at :207) is a single function spa",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/join.js",
+   "category": "leaked_internal",
+   "description": "`export function resolveJoinIdentity(name, org)` at join.js:",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/skills.js",
+   "category": "missing_boundary",
+   "description": "Route-to-route import: skills.js:27 `import { resolveInstall",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "missing_boundary",
+   "description": "A generic SQLite FTS query builder is hosted inside the foru",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "missing_boundary",
+   "description": "The docs domain service imports generic text utilities from ",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "god_object",
+   "description": "meetings.js is a 1399-line module with 44 named exports span",
+   "first_seen": "2026-10-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "In _searchVisibleClauses, a staff actor with myDms.length ==",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/admin.js",
+   "category": "logic_bug",
+   "description": "PATCH /api/v1/admin/installs/:id applies the status cascade ",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/admin.js",
+   "category": "logic_bug",
+   "description": "PATCH /api/v1/accounts/:id performs the install_uuid update ",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "sendMessage checks idempotency_key globally without scoping ",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "listDms builds last_message from the latest DM row without f",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "logic_bug",
+   "description": "zonedWallToUtcMs validates month, day, hour, and minute, but",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "listDms unreadStmt counts all non-hidden DM messages beyond ",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "logic_bug",
+   "description": "lifecycleEmailContent computes graceEnd as license_expires_a",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail-poller.js",
+   "category": "logic_bug",
+   "description": "When `drainOutbox` rejects or throws before assigning `summa",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "logic_bug",
+   "description": "The invite To header inserts the attendee display name witho",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "logic_bug",
+   "description": "mapTranscriptSpeakers sets row.speaker_label to m.display wh",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/_raw-span.js",
+   "category": "inline_duplication",
+   "description": "Identical 13-line function body (as rawSpan, rawSpanFromDecl",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-admin-api.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"bootstrappedApp\" duplicated ",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/scripts/bot-harness/bot-harness.js",
+   "category": "leaked_internal",
+   "description": "Dead exports: `export { C, results, p7Assert, p8Cleanup, t0l",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "missing_boundary",
+   "description": "The realtime chat hub (createChatHub at L189 plus the ~170-l",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/agent.js",
+   "category": "leaked_internal",
+   "description": "Dead re-export: `export { parseScopes };` at L12 re-exports ",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "god_object",
+   "description": "God object: 1660 LOC with 61 exports (constants L19-45, func",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/live-transcript.js",
+   "category": "leaked_internal",
+   "description": "Dead export: `export const liveTranscriptHub = new EventEmit",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "missing_boundary",
+   "description": "A generic IANA timezone utility cluster is trapped inside th",
+   "first_seen": "2026-10-31",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/middleware/rate-limit.js",
+   "category": "logic_bug",
+   "description": "`req.context = req.context || {}` assigns to Fastify's `requ",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/forum.js",
+   "category": "logic_bug",
+   "description": "In listThreads, the `sort === 'replies'` branch orders by `p",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/forum.js",
+   "category": "logic_bug",
+   "description": "muteUser validates `scope` against 'all'|'forum'|'post' (lin",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "long_function",
+   "description": "Function \"sendMessage\" spans 86 lines (> 80)",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/forum.js",
+   "category": "logic_bug",
+   "description": "createThread calls `assertCanPost(db, user)` where `user` ca",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meeting-end-work.js",
+   "category": "inline_duplication",
+   "description": "Identical 5-line function body \"quoteDisplayName\" duplicated",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-meeting-end-work.js",
+   "category": "inline_duplication",
+   "description": "Identical 6-line function body \"baseCfg\" duplicated across 2",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/code-review-false-positives.js",
+   "category": "whitelist_stale",
+   "description": "Whitelist aging lint: 2 false-positive whitelist entries are",
+   "first_seen": "2026-11-01",
+   "occurrences": 4
+  },
+  {
+   "file": "src/services/agent.js",
+   "category": "leaked_internal",
+   "description": "Five exports have zero importers anywhere (verified: full mu",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/chat.js",
+   "category": "leaked_internal",
+   "description": "17 of 56 exports are never imported by any module. Verified ",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/chat.js",
+   "category": "leaked_internal",
+   "description": "Dead export: `isSupportedUploadMime` (export statement at li",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/jitsi.js",
+   "category": "leaked_internal",
+   "description": "The token-decoding/verification half of jitsi.js's export su",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/meeting-artifacts.js",
+   "category": "leaked_internal",
+   "description": "`safeReadArtifactPath` (export at line 277) is a path-valida",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/meeting-end-work.js",
+   "category": "leaked_internal",
+   "description": "`endWorkCandidates` (export at line 60) is an internal helpe",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/meetings.js",
+   "category": "missing_module_boundary",
+   "description": "meetings.js (1482 lines, ~45 exports) embeds a self-containe",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/sessions.js",
+   "category": "leaked_internal",
+   "description": "`gcExpiredAdminSessions` (export at line 98) is an internal ",
+   "first_seen": "2026-11-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "detectUploadMime only scans the first 256 bytes for SVG scri",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/middleware/session.js",
+   "category": "logic_bug",
+   "description": "attachSession() returns as soon as the first valid session c",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "_resolveReplyTarget allows replying to a hidden root message",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "xss",
+   "description": "new sink pattern candidate: fs.writeFileSync of attacker-con",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/license.js",
+   "category": "logic_bug",
+   "description": "On re-activation, setInstallStatus() runs applyLifecycleTran",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meeting-end-work.js",
+   "category": "logic_bug",
+   "description": "runEndWorkPass only enforces the 25-meeting budget while bui",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-meeting-invite-chain.js",
+   "category": "logic_bug",
+   "description": "The bare-LF guard is inverted. `assert.ok(ics.replace(/\\r\\n/",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "messageView exposes idempotency_key in every message view, l",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "sendMessage's idempotency duplicate path returns an existing",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meeting-end-work.js",
+   "category": "logic_bug",
+   "description": "describeStartLine passes meeting.client_tz directly to Intl ",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "logic_bug",
+   "description": "plainInvite formats the End line with d.abbr, the timezone a",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-meeting-page-routes.js",
+   "category": "logic_bug",
+   "description": "The wrong-confirm revoke block selects the row to target wit",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "leaked_internal",
+   "description": "14 exports have zero consumers outside chat.js (verified: ea",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/forum.js",
+   "category": "leaked_internal",
+   "description": "4 exports have zero consumers outside forum.js (verified aga",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/forum.js",
+   "category": "missing_module_boundary",
+   "description": "ftsQuery (export at forum.js:841) is a generic FTS5 token-qu",
+   "first_seen": "2026-11-02",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-chat-phase1.js",
+   "category": "logic_bug",
+   "description": "assert.equal is called with only a single boolean expression",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/agent.js",
+   "category": "logic_bug",
+   "description": "listAgentKeys is documented to return \"prefix + metadata onl",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "fetchBodyText passes the FETCH literal to decodeQuotedPrinta",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meeting-end-work.js",
+   "category": "logic_bug",
+   "description": "sendGuestPageLinks receives nowMs (and runMeetingEndWork use",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "listChannelMessages only null-checks afterCursor/beforeCurso",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "sendMessage validates reply_to via _resolveReplyTarget befor",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/live-transcript.js",
+   "category": "logic_bug",
+   "description": "Empty-room reaping in _pushSegment is only evaluated for the",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "parseHeaders matches header names against the raw block with",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "god_object",
+   "description": "meetings.js (1485 LOC, ~40 exports spanning lines 21-1442) m",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "setIdentityCookie is exported (export line auth.js:239) but ",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "clearIdentityCookie is exported from a routes module (export",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "finishCustomerLogin is exported (export line auth.js:266) bu",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/license.js",
+   "category": "leaked_internal",
+   "description": "The re-export `export { deriveLifecycleState };` (license.js",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/live-transcript.js",
+   "category": "leaked_internal",
+   "description": "`export const liveTranscriptHub = new EventEmitter(); // res",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "missing_boundary",
+   "description": "The ICS/tz leaf primitives (escapeIcsText:243, foldIcsLine:2",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "leaked_internal",
+   "description": "appendTombstone is exported (export line meetings.js:1215) b",
+   "first_seen": "2026-11-03",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "logic_bug",
+   "description": "When the derived lifecycle state becomes 'active', this UPDA",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "logic_bug",
+   "description": "The OAuth state cookie and identity cookie helpers hard-code",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "logic_bug",
+   "description": "POST /api/v1/chat/channels/:id/read does not verify that the",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "logic_bug",
+   "description": "message:edited fan-out is broadcast to all channel connectio",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "rowToView() builds messageView() without passing the request",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "logic_bug",
+   "description": "createPost allocates the auto slug via `slug = uniqueSlug(db",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "listVisibleChannels() computes pinned_count with a subquery ",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "logic_bug",
+   "description": "sendMeetingInvites guarantees that a failed recipient is log",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "logic_bug",
+   "description": "completeEndedMeetings returns all ids selected as due, but t",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "missing_boundary",
+   "description": "A ~175-line in-memory realtime hub (connection/presence trac",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/join.js",
+   "category": "leaked_internal",
+   "description": "resolveJoinIdentity (join.js:64, with helpers cleanJoinName/",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "missing_boundary",
+   "description": "Worker transcript-document parsing/validation (parseTranscri",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog-keys.js",
+   "category": "leaked_internal",
+   "description": "blog-keys.js:14 re-exports `parseScopes` (owned by services/",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog-keys.js",
+   "category": "architecture",
+   "description": "Duplicated service-key machinery: blog-keys.js (hashKey:19, ",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "missing_boundary",
+   "description": "services/chat.js is a 1730-line, 47-export module that also ",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "god_object",
+   "description": "meetings.js presents a 33-symbol export list spanning six un",
+   "first_seen": "2026-11-04",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog-api.js",
+   "category": "logic_bug",
+   "description": "The shared auth preHandler calls verifyBlogKey before the IP",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "logic_bug",
+   "description": "Hub close/error handlers remove connections with _hubDeleteC",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "logic_bug",
+   "description": "lifecycleEmailContent builds `const expires = new Date(insta",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "broken_contract",
+   "description": "applyLifecycleTransition's JSDoc (line 323) documents the re",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "clearIdentityCookie (export line 251) is a cookie primitive ",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "missing_module_boundary",
+   "description": "A self-contained in-memory connection/presence hub \u2014 15 _hub",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/blog.js",
+   "category": "missing_module_boundary",
+   "description": "Five generic text/slug utilities that have no blog-table dep",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/lifecycle.js",
+   "category": "leaked_internal",
+   "description": "4 of the module's 6 exports have no production consumer. I v",
+   "first_seen": "2026-11-05",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "connectImap returns a session after AUTHENTICATE without sel",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "logic_bug",
+   "description": "DELETE /api/v1/chat/messages/:id/reactions/:emoji is gated w",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "logic_bug",
+   "description": "listChatNotifications builds its before cursor with only `if",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/live-transcript.js",
+   "category": "broken_contract",
+   "description": "The factory JSDoc documents `subscribe(meetingId, reply) -> ",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "logic_bug",
+   "description": "_awaitGreeting resolves on the first untagged line unless it",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/middleware/rate-limit.js",
+   "category": "leaked_internal",
+   "description": "The module's only export is `export function createRateLimit",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/chat.js",
+   "category": "missing_boundary",
+   "description": "1306-line route module spanning four concerns: the in-memory",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "missing_boundary",
+   "description": "Export list spans two unrelated concerns: a TLS IMAP protoco",
+   "first_seen": "2026-11-06",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "god_object",
+   "description": "1751 LOC with 45 exports spanning seven unrelated domains: c",
+   "first_seen": "2026-11-08",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meetings.js",
+   "category": "leaked_internal",
+   "description": "The 2026-11-03 god_object split moved ICS/tz/display/email/s",
+   "first_seen": "2026-11-08",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "logic_bug",
+   "description": "setAccountShare does not guard the case where cleanAccountSh",
+   "first_seen": "2026-11-08",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "logic_bug",
+   "description": "listRecipients LEFT JOINs doc_share_links on any non-revoked",
+   "first_seen": "2026-11-08",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-end-work-journey.js",
+   "category": "copy_paste",
+   "description": "Identical 50-line function body \"startFakeSmtp\" duplicated a",
+   "first_seen": "2026-11-09",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-meetings-tz.js",
+   "category": "broken_contract",
+   "description": "The new test imports the named export HttpError from portal/",
+   "first_seen": "2026-11-09",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/meeting-admin.js",
+   "category": "missing_boundary",
+   "description": "The route module owns artifact-file I/O and the transcript w",
+   "first_seen": "2026-11-09",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "missing_boundary",
+   "description": "The docs domain service exports install-domain helpers: `ins",
+   "first_seen": "2026-11-09",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "leaked_internal",
+   "description": "Dead export `userDocGrants` (export line 948: `export functi",
+   "first_seen": "2026-11-09",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "leaked_internal",
+   "description": "Dead export `listRedirects` (export line 969: `export functi",
+   "first_seen": "2026-11-09",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "logic_bug",
+   "description": "uniqueCollectionSlug and the parallel uniqueDocSlug only tru",
+   "first_seen": "2026-11-10",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "logic_bug",
+   "description": "moveDoc fetches the target collection but does not verify th",
+   "first_seen": "2026-11-10",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "logic_bug",
+   "description": "addDocRecipient resolves install with installOf, which retur",
+   "first_seen": "2026-11-10",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "missing_module_boundary",
+   "description": "Install-domain primitives are hosted in the docs service: in",
+   "first_seen": "2026-11-10",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/docs.js",
+   "category": "god_object",
+   "description": "docs.js (1055 lines, 35 named exports) spans at least five s",
+   "first_seen": "2026-11-10",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/notify.js",
+   "category": "architecture",
+   "description": "sendTicketNotice (notify.js:31) is the generic email_outbox ",
+   "first_seen": "2026-11-10",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/calendar-ics.js",
+   "category": "dependency_direction_violation",
+   "description": "calendar-ics.js is a pure 290-line ICS string builder (no db",
+   "first_seen": "2026-11-11",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-dst-guest-journey.js",
+   "category": "inline_duplication",
+   "description": "Identical 8-line function body \"mimePartB64\" duplicated acro",
+   "first_seen": "2026-11-12",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/tests/test-integration-dst-guest-journey.js",
+   "category": "logic_bug",
+   "description": "The subject assertion at line 251 and the plain-body client-",
+   "first_seen": "2026-11-12",
+   "occurrences": 1
+  },
+  {
+   "file": "",
+   "category": "integration_test",
+   "description": "[INTEGRATION-TEST] test-calendar-ics-zone-roundtrip: FAIL\n[I",
+   "first_seen": "2026-11-13",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/calendar-ics.js",
+   "category": "leaked_internal",
+   "description": "shortTzName (export function shortTzName, line 76) is a dead",
+   "first_seen": "2026-11-13",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/calendar-ics.js",
+   "category": "leaked_internal",
+   "description": "Dead export: `shortTzName` is exported at line 76 (inline `e",
+   "first_seen": "2026-11-15",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/oidc.js",
+   "category": "logic_bug",
+   "description": "verifyIdToken() does not enforce the JWKS key ID. When heade",
+   "first_seen": "2026-11-15",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meeting-files.js",
+   "category": "leaked_internal",
+   "description": "Dead export / leaked internal: `formatDuration` is exported ",
+   "first_seen": "2026-11-16",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/meeting-files.js",
+   "category": "leaked_internal",
+   "description": "Dead export / leaked internal: `formatSize` is exported at p",
+   "first_seen": "2026-11-16",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-dst-guest-join.js",
+   "category": "logic_bug",
+   "description": "The once-a-year fall-back guard (lines 135-138) advances `st",
+   "first_seen": "2026-11-18",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "category": "inline_duplication",
+   "description": "Identical 11-line function body \"wallPartsAgo\" duplicated ac",
+   "first_seen": "2026-11-19",
+   "occurrences": 5
+  },
+  {
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "category": "inline_duplication",
+   "description": "Identical 8-line function body \"rendersToWall\" duplicated ac",
+   "first_seen": "2026-11-19",
+   "occurrences": 5
+  },
+  {
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "category": "inline_duplication",
+   "description": "Identical 10-line function body \"wallPartsAt\" duplicated acr",
+   "first_seen": "2026-11-19",
+   "occurrences": 5
+  },
+  {
+   "file": "portal/src/middleware/admin-gate.js",
+   "category": "architecture",
+   "description": "The shared export requireAdminHtmlG (declared at line 25) ha",
+   "first_seen": "2026-11-21",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/jitsi-wrapper.js",
+   "category": "leaked_internal",
+   "description": "Dead export: `CONFIG_OVERRIDE_PREFIX` is exported at the exp",
+   "first_seen": "2026-11-23",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/mail/imap.js",
+   "category": "missing_boundary",
+   "description": "Missing module boundary: portal/src/services/mail/imap.js (3",
+   "first_seen": "2026-11-23",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/webhooks.js",
+   "category": "leaked_internal",
+   "description": "Dead export: `WEBHOOK_TIMEOUT_MS_DEFAULT` is exported at the",
+   "first_seen": "2026-11-23",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/webhooks.js",
+   "category": "leaked_internal",
+   "description": "Dead export: `WEBHOOK_RETRY_DELAY_MS_DEFAULT` is exported at",
+   "first_seen": "2026-11-23",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/blog-admin.js",
+   "category": "leaked_internal",
+   "description": "Dead export + duplicated constant: `export const BLOG_WEBHOO",
+   "first_seen": "2026-11-24",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-berlin-guest-join.js",
+   "category": "missing_module_boundary",
+   "description": "Byte-identical (md5-verified) private helpers are redefined ",
+   "first_seen": "2026-11-24",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "clearIdentityCookie (export statement at src/routes/auth.js:",
+   "first_seen": "2026-11-25",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/code-review-false-positives.js",
+   "category": "whitelist_stale",
+   "description": "Whitelist aging lint: 6 false-positive whitelist entries are",
+   "first_seen": "2026-11-26",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/code-review-false-positives.js",
+   "category": "whitelist_stale",
+   "description": "Whitelist aging lint: 27 false-positive whitelist entries ar",
+   "first_seen": "2026-11-27",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "export function clearIdentityCookie(reply, secure) at src/ro",
+   "first_seen": "2026-11-27",
+   "occurrences": 1
+  },
+  {
+   "file": "src/services/code-review-false-positives.js",
+   "category": "whitelist_stale",
+   "description": "Whitelist aging lint: 4 false-positive whitelist entries are",
+   "first_seen": "2026-11-28",
+   "occurrences": 2
+  },
+  {
+   "file": "portal/src/routes/auth.js",
+   "category": "leaked_internal",
+   "description": "The export at portal/src/routes/auth.js:251 (`export functio",
+   "first_seen": "2026-11-28",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/services/chat.js",
+   "category": "god_object",
+   "description": "chat.js is 1752 lines with 46 exports spanning at least five",
+   "first_seen": "2026-11-29",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/middleware/admin-gate.js",
+   "category": "architecture",
+   "description": "The exported G-gate requireAdminHtmlG (header at line 25) ha",
+   "first_seen": "2026-11-30",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/src/routes/agent-admin.js",
+   "category": "logic_bug",
+   "description": "The HTML form re-render paths pass raw listAgentKeys(db) row",
+   "first_seen": "2026-12-01",
+   "occurrences": 1
+  },
+  {
+   "file": "portal/tests/test-integration-d4-window-parity.js",
+   "category": "inline_duplication",
+   "description": "Identical 6-line function body \"observerDefault\" duplicated ",
+   "first_seen": "2026-12-01",
+   "occurrences": 1
+  }
+ ]
+}

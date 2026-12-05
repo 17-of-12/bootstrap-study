@@ -1,0 +1,361 @@
+{
+ "schema": "research-gate/claims/1",
+ "_doc": [
+  "Each entry binds one sentence of STUDY.md to one measurement. A sentence that quotes several numbers appears once per measurement, because the claims layer also checks that the claim's context is a substring of the measurement's own context, and one sentence cannot honestly restate three different experimental conditions.",
+  "The text is sliced out of STUDY.md by build-registries.py, not retyped, so a claim cannot drift from the sentence it is supposed to be about."
+ ],
+ "claims": [
+  {
+   "id": "c01-commits:git.total",
+   "text": "| commits | 409 |\n| starting point | one self-contained static `index.",
+   "metrics": [
+    "git.total"
+   ],
+   "context": "git rev-list --count HEAD",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c02-origin:repo.orig_bytes",
+   "text": "one self-contained static `index.",
+   "metrics": [
+    "repo.orig_bytes"
+   ],
+   "context": "the single static index.html the project started from",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c03-dispatches:rev.dispatches",
+   "text": "73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "rev.dispatches"
+   ],
+   "context": "nightly review runs, 2026-10-28 to 2026-12-04",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c03-dispatches:rev.nights",
+   "text": "73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "rev.nights"
+   ],
+   "context": "distinct calendar days with at least one review",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c04-findings:rev.findings",
+   "text": "| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "rev.findings"
+   ],
+   "context": "sum of findings arrays over all runs",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c05-admitted:rev.admitted",
+   "text": "| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "rev.admitted"
+   ],
+   "context": "findings admitted to the repair queue",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c05-admitted:rev.dispatches",
+   "text": "| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "rev.dispatches"
+   ],
+   "context": "nightly review runs, 2026-10-28 to 2026-12-04",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c06-once:loop.distinct",
+   "text": "Of 262 distinct findings, 224 appeared exactly once.",
+   "metrics": [
+    "loop.distinct"
+   ],
+   "context": "distinct (file, category, description) signatures over all runs",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c06-once:loop.once",
+   "text": "Of 262 distinct findings, 224 appeared exactly once.",
+   "metrics": [
+    "loop.once"
+   ],
+   "context": "signatures raised in exactly one review run",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c07-latency:loop.median_days",
+   "text": "Median latency from detection to fix: 0 days.",
+   "metrics": [
+    "loop.median_days"
+   ],
+   "context": "detection to matching fix commit",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c08-latency-tail:loop.same_or_next",
+   "text": "195 of the\nmatched fixes landed on the same day or the next.",
+   "metrics": [
+    "loop.same_or_next"
+   ],
+   "context": "fixed within one calendar day of detection",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c08-latency-tail:loop.matched",
+   "text": "195 of the\nmatched fixes landed on the same day or the next.",
+   "metrics": [
+    "loop.matched"
+   ],
+   "context": "signatures with a later commit touching the same file and category",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c09-suite:suite.tests",
+   "text": "1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "suite.tests"
+   ],
+   "context": "node --test total in the last recorded platform scan",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c09-suite:suite.fail",
+   "text": "1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "suite.fail"
+   ],
+   "context": "failures in the same scan",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c10-hosts:live.hosts",
+   "text": "6 TLS-secured public hosts, 22 schema migrations, 81 database tables |\n| source under test | 34,621 lines of portal source, 33,375 lines of tests |\n| test suite at the end | 1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "live.hosts"
+   ],
+   "context": "public hostnames probed",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c10-hosts:wh.migrations",
+   "text": "6 TLS-secured public hosts, 22 schema migrations, 81 database tables |\n| source under test | 34,621 lines of portal source, 33,375 lines of tests |\n| test suite at the end | 1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "wh.migrations"
+   ],
+   "context": "schema_migrations rows in the live database",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c10-hosts:wh.tables",
+   "text": "6 TLS-secured public hosts, 22 schema migrations, 81 database tables |\n| source under test | 34,621 lines of portal source, 33,375 lines of tests |\n| test suite at the end | 1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "wh.tables"
+   ],
+   "context": "sqlite_master table count in the live portal database",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c11-source:repo.src_lines",
+   "text": "34,621 lines of portal source, 33,375 lines of tests |\n| test suite at the end | 1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "repo.src_lines"
+   ],
+   "context": "portal src, lib, views and public",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c11-source:repo.test_lines",
+   "text": "34,621 lines of portal source, 33,375 lines of tests |\n| test suite at the end | 1,134 node tests, 0 failures |\n| nightly review dispatches | 73 dispatches over 38 nights |\n| findings raised | 313 |\n| distinct findings | 262 |\n| distinct findings that never recurred | 224 |\n| distinct findings with a matching fix commit | 228 of 262 |\n| median detection-to-fix latency | 0 days |\n| commits traceable to the review machinery | 111 of 409 |\n| review dispatches that admitted a finding for repair | 38 of 73 |\n\nThe short version: the agents wrote almost all of the code, and the standards held not because\nan agent remembered them but because a test failed when it forgot.",
+   "metrics": [
+    "repo.test_lines"
+   ],
+   "context": "portal/tests JS",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c12-attribution:git.citing",
+   "text": "111 of 409 commits \u2014 27 percent \u2014 state in their message that they come from the review\nmachinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the\nnightly scan.",
+   "metrics": [
+    "git.citing"
+   ],
+   "context": "subjects citing code-audit, code-review or the nightly scan",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c12-attribution:git.total",
+   "text": "111 of 409 commits \u2014 27 percent \u2014 state in their message that they come from the review\nmachinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the\nnightly scan.",
+   "metrics": [
+    "git.total"
+   ],
+   "context": "git rev-list --count HEAD",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c13-with-tests:gitf.tests",
+   "text": "93 of those 111 commits modify test files in the same commit (58 touch a\nservice module, 30 a route module, 10 a host script), which is the standard's own rule being\nfollowed rather than asserted.",
+   "metrics": [
+    "gitf.tests"
+   ],
+   "context": "review-driven commits that also modified a test file; attested \u2014 the rule is rule-sensitive, see bin/recount-commit-files.py",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c13-with-tests:git.citing",
+   "text": "93 of those 111 commits modify test files in the same commit (58 touch a\nservice module, 30 a route module, 10 a host script), which is the standard's own rule being\nfollowed rather than asserted.",
+   "metrics": [
+    "git.citing"
+   ],
+   "context": "subjects citing code-audit, code-review or the nightly scan",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c14-top4:cat.top4_share",
+   "text": "Four categories account for 77 percent of everything raised.",
+   "metrics": [
+    "cat.top4_share"
+   ],
+   "context": "share of all findings from the four largest detectors, printed rounded",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c15-webhost:wh.containers",
+   "text": "it runs 26 containers and 9 systemd\nunits of its own.",
+   "metrics": [
+    "wh.containers"
+   ],
+   "context": "docker ps on the webhost",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c15-webhost:wh.units",
+   "text": "it runs 26 containers and 9 systemd\nunits of its own.",
+   "metrics": [
+    "wh.units"
+   ],
+   "context": "project systemd units on the webhost",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c16-duration:rev.median_minutes",
+   "text": "the median dispatch is 5.",
+   "metrics": [
+    "rev.median_minutes"
+   ],
+   "context": "median over the same set",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c17-controller:pd.reviews",
+   "text": "188\ncompleted reviews, 8,116 findings, 1,172 admitted for repair, and 1,848 code-audit\ninvestigations resolved out of 4,342 filed.",
+   "metrics": [
+    "pd.reviews"
+   ],
+   "context": "completed reviews, target pi-dispatch",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c17-controller:pd.findings",
+   "text": "188\ncompleted reviews, 8,116 findings, 1,172 admitted for repair, and 1,848 code-audit\ninvestigations resolved out of 4,342 filed.",
+   "metrics": [
+    "pd.findings"
+   ],
+   "context": "findings raised",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c17-controller:pd.admitted",
+   "text": "188\ncompleted reviews, 8,116 findings, 1,172 admitted for repair, and 1,848 code-audit\ninvestigations resolved out of 4,342 filed.",
+   "metrics": [
+    "pd.admitted"
+   ],
+   "context": "admitted for repair",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c17b-controller:pd.resolved",
+   "text": "1,848 code-audit\ninvestigations resolved out of 4,342 filed.",
+   "metrics": [
+    "pd.resolved"
+   ],
+   "context": "code-audit investigations resolved",
+   "where": [
+    "study"
+   ]
+  },
+  {
+   "id": "c17b-controller:pd.filed",
+   "text": "1,848 code-audit\ninvestigations resolved out of 4,342 filed.",
+   "metrics": [
+    "pd.filed"
+   ],
+   "context": "code-audit investigations filed",
+   "where": [
+    "study"
+   ]
+  }
+ ]
+}

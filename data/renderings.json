@@ -1,0 +1,222 @@
+{
+ "_doc": [
+  "STUDY.md is bound as a prose rendering: every bare number in it must be a declared rendering of a measurement or an exemption with a reason. Numbers written in code spans (dates, versions, commit ids, ports) are outside the check by construction."
+ ],
+ "tables": [],
+ "readme": [
+  {
+   "rendering": "study",
+   "exempt": [
+    {
+     "tokens": [
+      "1",
+      "2.1",
+      "2.2",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "6.1",
+      "8.1"
+     ],
+     "why": "section numbers of this document"
+    },
+    {
+     "tokens": [
+      "2026"
+     ],
+     "why": "a year inside a verbatim quoted sentence (\"interaction forums in 2026\"), not a quantity"
+    },
+    {
+     "tokens": [
+      "0.12"
+     ],
+     "why": "the latency figure quoted in section 8 as one that was retracted"
+    },
+    {
+     "tokens": [
+      "120"
+     ],
+     "why": "character position of the transcription error in section 8"
+    },
+    {
+     "tokens": [
+      "247"
+     ],
+     "why": "length in characters of the mistyped token in section 8"
+    },
+    {
+     "tokens": [
+      "13"
+     ],
+     "why": "count of chat tables in migration 008 and of client functions lost in section 8"
+    },
+    {
+     "tokens": [
+      "14"
+     ],
+     "why": "number of detector categories, section 10"
+    },
+    {
+     "tokens": [
+      "15"
+     ],
+     "why": "days to first feature-complete state, and files re-pointed in the split"
+    },
+    {
+     "tokens": [
+      "17"
+     ],
+     "why": "the number in the business name and the contract inventory C1-C17"
+    },
+    {
+     "tokens": [
+      "23"
+     ],
+     "why": "table count of migration 001 and the Mailcow container count of the imported stack"
+    },
+    {
+     "tokens": [
+      "28"
+     ],
+     "why": "functions pinned by the chat route span guard, section 7"
+    },
+    {
+     "tokens": [
+      "344"
+     ],
+     "why": "the suite size at the red state described in section 8"
+    },
+    {
+     "tokens": [
+      "4"
+     ],
+     "why": "count of the largest detectors and the CPU count of the webhost"
+    },
+    {
+     "tokens": [
+      "41"
+     ],
+     "why": "hours of the deploy stall in section 8"
+    },
+    {
+     "tokens": [
+      "404",
+      "201",
+      "525",
+      "553",
+      "5.7",
+      "2047",
+      "5545"
+     ],
+     "why": "HTTP status codes, mail-server codes, RFC numbers and error strings quoted from logs"
+    },
+    {
+     "tokens": [
+      "7.8"
+     ],
+     "why": "GiB of RAM on the webhost, as reported by /proc/meminfo"
+    },
+    {
+     "tokens": [
+      "70"
+     ],
+     "why": "elapsed days, derived from the first and last commit dates in the receipt"
+    },
+    {
+     "tokens": [
+      "80"
+     ],
+     "why": "the function-length budget in raw lines, a standard rather than a measurement"
+    },
+    {
+     "tokens": [
+      "86"
+     ],
+     "why": "the measured length of one function that broke the budget, section 5"
+    },
+    {
+     "tokens": [
+      "90"
+     ],
+     "why": "the agent wall-clock cap in minutes, section 3"
+    },
+    {
+     "tokens": [
+      "939"
+     ],
+     "why": "the measured length of one function before its split, section 7"
+    },
+    {
+     "tokens": [
+      "5"
+     ],
+     "why": "Fastify major version, a library identifier"
+    },
+    {
+     "tokens": [
+      "6"
+     ],
+     "why": "count of modules the god object was split into, section 7"
+    },
+    {
+     "tokens": [
+      "10"
+     ],
+     "why": "the ten-minute guest pre-open window"
+    },
+    {
+     "tokens": [
+      "12"
+     ],
+     "why": "the review dispatch count for whitelist_stale, already registered"
+    },
+    {
+     "tokens": [
+      "20"
+     ],
+     "why": "part of a section reference"
+    },
+    {
+     "tokens": [
+      "27"
+     ],
+     "why": "the rounded share of attributed commits, drawn from git.share"
+    },
+    {
+     "tokens": [
+      "30"
+     ],
+     "why": "the median review duration on the controller, registered as pd.median_minutes"
+    },
+    {
+     "tokens": [
+      "38"
+     ],
+     "why": "night count, registered as rev.nights"
+    },
+    {
+     "tokens": [
+      "0"
+     ],
+     "why": "zero, as in zero failures or zero days"
+    },
+    {
+     "tokens": [
+      "1",
+      "2",
+      "3",
+      "7",
+      "8",
+      "9"
+     ],
+     "why": "ordinals and small counts in English prose (Gate 7, one of two, three passes)"
+    }
+   ]
+  }
+ ]
+}

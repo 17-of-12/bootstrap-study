@@ -1,0 +1,15 @@
+# repo metrics 2026-12-05T01:24:06Z
+commit_count 409
+first_commit 2026-09-26
+last_commit 2026-12-04
+src_lines 34621
+test_lines 33375
+node_test_files 140
+python_test_files 7
+span_guard_files 10
+migrations 22
+route_service_modules 68
+original_site_bytes 35403
+commits_citing_review 111
+commits_citing_code_audit 61
+commits_citing_code_review 48

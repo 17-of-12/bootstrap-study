@@ -1,0 +1,68 @@
+{
+ "schema": "research-gate/receipts/1",
+ "receipts": [
+  {
+   "id": "r.reviews17",
+   "path": "evidence/reviews-17of12.jsonl",
+   "sha256": "e0269e810c6aeb04aec0b8aaac72b8c02d9e7ce031cf339976490b095801b2e1",
+   "kind": "file",
+   "note": "one JSON object per nightly review run of the 17of12 estate, with the findings array verbatim"
+  },
+  {
+   "id": "r.findings",
+   "path": "evidence/findings-analysis.json",
+   "sha256": "716576554dda4c112efc74eb35dc2bebf886ffc43b27c615b3cf1e15b1ee03d4",
+   "kind": "file",
+   "note": "distinct-finding signatures derived from the review rows"
+  },
+  {
+   "id": "r.latency",
+   "path": "evidence/fix-latency.json",
+   "sha256": "ea6095a216a19d288beebb5483a1961bcb21331024b0afb772feb08d2501d7ca",
+   "kind": "file",
+   "note": "detection-to-fix join: each distinct finding matched to the first later commit touching the same file"
+  },
+  {
+   "id": "r.git",
+   "path": "evidence/git-log.tsv",
+   "sha256": "2153eb41c94dae13dcc3221efc8ef477bfc0edc06ae8ad4dac9b264bd72afbd6",
+   "kind": "repo",
+   "note": "all commits with full message bodies, from git log in the project repository"
+  },
+  {
+   "id": "r.metrics",
+   "path": "evidence/repo-metrics.txt",
+   "sha256": "b93c6fba7da91ac3202e3fdb47750bf99d6d948994e78e8748f4c4649d375141",
+   "kind": "command",
+   "note": "counts read from the working tree by find/ls/git"
+  },
+  {
+   "id": "r.nightly",
+   "path": "evidence/nightly-scan.json",
+   "sha256": "642bd56f9e8df768fb612fe3d2907a44a5b5478791cf29808730924a03224c4a",
+   "kind": "file",
+   "note": "the last 30 nightly platform scans of the estate, with verdicts and suite counts"
+  },
+  {
+   "id": "r.webhost",
+   "path": "evidence/webhost-stack.txt",
+   "sha256": "022ffba17c1d9f993d085da9ad5460e8caf73b82b9c805d1a9dc532635d0fed1",
+   "kind": "command",
+   "note": "read-only inventory of the webhost: OS, units, containers, certificate, database size"
+  },
+  {
+   "id": "r.live",
+   "path": "evidence/live-endpoints.txt",
+   "sha256": "0b232f71b5a25232211a50f66a46bd934b4fa4f7474b60fa6ec101d31f3588c1",
+   "kind": "http",
+   "note": "HTTP status of each public host at capture time"
+  },
+  {
+   "id": "r.pidispatch",
+   "path": "evidence/reviews-pi-dispatch.txt",
+   "sha256": "139539600a24c90a29ffa83137609a5ea84d4c478984115a4597610c222fe0b6",
+   "kind": "command",
+   "note": "aggregate of the same review machinery run against the controller codebase"
+  }
+ ]
+}

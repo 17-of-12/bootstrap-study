@@ -1,0 +1,7 @@
+# live endpoint status 2026-12-05T01:24:37Z
+17of12.com                 200
+portal.17of12.com          200
+blog.17of12.com            200
+meetings.17of12.com        200
+mail.17of12.com            200
+crm.17of12.com             200

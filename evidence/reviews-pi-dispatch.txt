@@ -1,0 +1,8 @@
+reviews_completed 188
+findings_total 8116
+admitted_total 1172
+investigations_resolved 1848
+investigations_filed 4342
+median_minutes 30.0
+agent_dispatches 964
+agent_minutes 5090.0

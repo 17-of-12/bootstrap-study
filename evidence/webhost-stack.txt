@@ -1,0 +1,55 @@
+# webhost stack inventory (read-only, captured 2026-12-04)
+host: mailhost.example
+os: Debian GNU/Linux 13 (trixie)
+kernel: 6.12.118+deb13-amd64
+vcpu: 4
+mem_gib: 7.8
+containers: 26
+
+--- relevant systemd units ---
+17of12-observer.service
+caddy.service
+coturn.service
+host-health.service
+jicofo.service
+jitsi-videobridge2.service
+jmr.service
+nginx.service
+prosody.service
+
+--- containers ---
+17of12-demo-backend|17of12-demo-backend:latest
+17of12-portal|17of12-portal:latest
+jmr|17of12/jmr:ee14861-user
+mailcowdockerized-acme-mailcow-1|ghcr.io/mailcow/acme:1.98
+mailcowdockerized-clamd-mailcow-1|ghcr.io/mailcow/clamd:1.4.6-1
+mailcowdockerized-dockerapi-mailcow-1|ghcr.io/mailcow/dockerapi:2.12
+mailcowdockerized-dovecot-mailcow-1|ghcr.io/mailcow/dovecot:2.3.21.1-2
+mailcowdockerized-memcached-mailcow-1|memcached:alpine
+mailcowdockerized-mysql-mailcow-1|mariadb:10.11
+mailcowdockerized-netfilter-mailcow-1|ghcr.io/mailcow/netfilter:1.64
+mailcowdockerized-nginx-mailcow-1|ghcr.io/mailcow/nginx:1.30.4-1
+mailcowdockerized-ofelia-mailcow-1|mcuadros/ofelia:latest
+mailcowdockerized-olefy-mailcow-1|ghcr.io/mailcow/olefy:1.15
+mailcowdockerized-php-fpm-mailcow-1|ghcr.io/mailcow/phpfpm:8.2.35-1
+mailcowdockerized-postfix-mailcow-1|ghcr.io/mailcow/postfix:3.10.12-1
+mailcowdockerized-postfix-tlspol-mailcow-1|ghcr.io/mailcow/postfix-tlspol:1.11.0
+mailcowdockerized-redis-mailcow-1|redis:7.4.11-alpine
+mailcowdockerized-rspamd-mailcow-1|ghcr.io/mailcow/rspamd:4.1.4-1
+mailcowdockerized-sogo-mailcow-1|ghcr.io/mailcow/sogo:5.12.11-1
+mailcowdockerized-unbound-mailcow-1|ghcr.io/mailcow/unbound:1.26.1-1
+mailcowdockerized-watchdog-mailcow-1|ghcr.io/mailcow/watchdog:2.11
+twenty-db-1|postgres:16.16
+twenty-redis-1|redis:7.4.12-alpine
+twenty-server-1|twentycrm/twenty:v2.65.1
+twenty-worker-1|twentycrm/twenty:v2.65.1
+wg-easy|ghcr.io/wg-easy/wg-easy:15.5.0
+
+--- certificate ---
+notAfter=Feb 17 01:00:28 2027 GMT
+X509v3 Subject Alternative Name:
+DNS:17of12.com, DNS:blog.17of12.com, DNS:mail.17of12.ai, DNS:mail.17of12.com, DNS:mail.17of12.tech, DNS:mailhost.example, DNS:meetings.17of12.com, DNS:portal.17of12.com
+
+--- portal database ---
+migrations: 22
+tables: 81

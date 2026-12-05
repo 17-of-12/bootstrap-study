@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this study, cite it as below."
+title: "Bootstrapping 17 of 12 with autonomous agents: a process and code-quality study"
+abstract: >-
+  A gated record of a business web estate built by autonomous coding agents over 70 days, and of
+  the mechanical gates that held its code quality: nightly review dispatches, detector taxonomy,
+  detection-to-fix latency, and the failure catalogue.
+authors:
+  - name: "17 of 12"
+    alias: "17-of-12"
+date-released: 2026-12-04
+license: Apache-2.0
+version: 1
+type: report
