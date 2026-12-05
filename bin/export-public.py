@@ -114,6 +114,11 @@ def scrub_tree(report: dict) -> None:
         print(f"  {n:4d}  {why}")
 
 
+# NOTE: this literal IS the published README. README.md in the source tree is a different file
+# that the exporter never reads, and an edit made only there does not reach the publication -- which
+# is how the first version of the publication shipped a README claiming its numbers were re-derived
+# on every check, months after that sentence had been corrected in the source copy. If you change
+# one, change both.
 PUBLIC_README = """# Bootstrapping 17 of 12 with autonomous agents
 
 A process and code-quality study of a business web estate built by autonomous coding agents
@@ -121,9 +126,10 @@ over 70 days: six public hosts, 22 schema migrations, 81 database tables, 409 co
 review machinery that kept the code from rotting while agents wrote it.
 
 `STUDY.md` is the paper. This repository is also a
-[research-gate](https://github.com/17-of-12/research-gate) publication, so the paper's numbers
-are not assertions: each is registered against a receipted file, re-derived on every check, and
-the tree is scanned for anything that should not be published.
+[research-gate](https://github.com/17-of-12/research-gate) publication: every load-bearing number
+is registered against a receipt, each check recomputes its recorded derivation and confirms the
+receipt still hashes to what was registered, and the tree is scanned for anything that should not
+be published. What that does and does not establish is set out below rather than implied here.
 
 ```bash
 research-gate check  .      # exit 0 = no blocking defect
@@ -139,6 +145,21 @@ Headline numbers, all receipted under `evidence/`:
 | nightly reviews | 73 dispatches over 38 nights, median 5.3 minutes |
 | findings | 313 raised, 262 distinct, 224 never recurred |
 | detection to fix | median 0 days |
+
+## What the gate establishes, and what it does not
+
+| capability | supported |
+|---|---|
+| the receipt still hashes to its recorded sha256 | yes |
+| the derivation equals the stored `raw` | yes |
+| `raw` was re-derived from the receipt by the gate | **no** |
+| a stated sentence means what its numbers say | no -- a human reads that |
+
+A transcription error between evidence and `raw` is invisible to the gate. Three aggregates in the
+commit-attribution block are weaker still: they were counted once by a script that is not in this
+tree, so they are marked **attested** rather than derived, and `bin/recount-commit-files.py` shows
+why -- the published rule returns two different counts depending on whether commit bodies are
+included, and neither reproduces the attested figure exactly.
 
 Section 8 of the study is the failure catalogue. A study that reports only the wins is
 marketing.
