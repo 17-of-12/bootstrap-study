@@ -5,10 +5,13 @@
 This is a record of how a business website, a customer portal, six supporting services and a
 self-hosted video-meeting platform were built on two rented Linux hosts by autonomous coding
 agents, and of the machinery that kept the code from rotting while they did it. It is written
-to be checkable: every load-bearing number in this document is registered against a receipt in
-`data/` and is re-derived mechanically by `research-gate`. Numbers that exist only for
-readability (dates, versions, ports, commit ids) are written in `code spans` and are not
-claims. Quoted messages are verbatim, including their spelling; profanity is masked with asterisks
+to be checkable, within a boundary stated plainly: every load-bearing number in this document is
+registered in `data/` against a receipt, and `research-gate` checks that each one equals the
+derivation recorded beside it and that the receipt still hashes to what was registered. It does
+not re-read the evidence and re-derive the numbers independently — that is the gap named in the
+README and in Appendix A, and the `commit-files` aggregates are the case where it bites. Numbers
+that exist only for readability (dates, versions, ports, commit ids) are written in `code spans`
+and are not claims. Quoted messages are verbatim, including their spelling; profanity is masked with asterisks
 and a host name inside a quote is replaced by its role in square brackets.
 
 ---
@@ -35,8 +38,10 @@ and a host name inside a quote is replaced by its role in square brackets.
 The short version: the agents wrote almost all of the code, and the standards held not because
 an agent remembered them but because a test failed when it forgot. A function that grows past
 its budget turns a green suite red, and a red suite stops the deploy. The nightly review is
-what finds the things no test was watching for yet; its findings land as commits with a
-regression test attached, which is why most of them are never reported twice.
+what finds the things no test was watching for yet. Most of its findings were repaired in the same
+commit or the next, and most were then not reported again — which is where the evidence stops:
+non-recurrence is what the loop observed, not a proof that the defect became impossible. Section
+6.1 sets out why those are different claims.
 
 ---
 
@@ -470,15 +475,16 @@ wrong. That is what the operator and the visual audits are for.
 
 ### 6.1 Does the loop close?
 
-Of 262 distinct findings, 224 appeared exactly once. Once found and fixed, the same defect
-was not raised again in the 38 nights of review that followed.
+Of 262 distinct findings, 224 appeared exactly once. The same signature was not raised again in
+the 38 nights of review that followed — whether because it was fixed, or for one of the reasons
+below.
 
 That is a statement about recurrence, and it is all it is. Non-recurrence is *consistent with* a
 repair but does not establish one: a finding can stop recurring because it was fixed, because the
 detector changed, because the file stopped being touched, or because the check that raised it was
 narrowed. The registry records which of the 228 matched fixes plausibly address the reported cause,
-but only the nine findings in section 7 were verified by hand against a test that fails without the
-fix. The honest reading of 224 is "the loop never saw it again", not "it cannot happen again".
+but only the eight findings in section 7 were verified by hand against a test that fails without
+the fix. The honest reading of 224 is "the loop never saw it again", not "it cannot happen again".
 
 228 of 262 distinct findings can be matched to a later commit that touches the same file and
 addresses the same category. Median latency from detection to fix: 0 days. 195 of the
@@ -613,8 +619,17 @@ tested.
 111 of 409 commits — 27 percent — state in their message that they come from the review
 machinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the
 nightly scan. 93 of those 111 commits modify test files in the same commit (58 touch a
-service module, 30 a route module, 10 a host script), which is the standard's own rule being
-followed rather than asserted. No human wrote the fix in any of them; a human wrote the detector,
+service module, 30 a route module), which is the standard's own rule being
+followed rather than asserted.
+
+Those file-level counts are attested, not derived: they were produced once by a script that is not
+in this tree, and the rule now published in `bin/recount-commit-files.py` returns `110` or `121`
+review-associated commits depending on whether message bodies are included, and `92` or `101`
+touching tests — the numbers the script prints, written as code because the publication cannot
+re-derive the file-level variant without a checkout. The `111` and `93` sit inside those ranges.
+Nothing else in this study depends on which variant is right: the argument is that a quarter to a
+third of commits are the review machinery's work, not that the fraction is `27.1` percent rather
+than `29.6`. No human wrote the fix in any of them; a human wrote the detector,
 the standard or the prompt.
 
 Attribution between the two pieces: 50 of the matched findings are in the meeting platform,
@@ -667,10 +682,19 @@ They are not a benchmark for agentic software engineering in general.
 
 ## Appendix A — measurement register
 
-Every number above is registered in `data/measurements.json` with a derivation over a receipted
-file in `evidence/`. `research-gate check` re-derives each one and fails if this document and the
-evidence disagree. Numbers in `code spans` (dates, versions, ports, commit hashes, identifiers)
-are outside the register by design.
+Every number above is registered in `data/measurements.json` with a derivation over the `raw`
+fields stored beside it, and a receipt whose sha256 is recorded. `research-gate check` recomputes
+each derivation from those stored fields and fails if this document and the register disagree; the
+provenance layer fails if a receipt's bytes have changed. What it does not do is re-read the receipt
+and derive the numbers from it a second time — so a transcription error between evidence and `raw`
+is invisible to the gate, and that limitation is stated in the README rather than left to be
+discovered.
+
+Three aggregates in the commit-attribution block are weaker still: they were counted once by a
+script that is not in this tree, so they are marked **attested** rather than derived. The published
+rule (`bin/recount-commit-files.py`) returns two different counts depending on whether commit
+bodies are included, and neither reproduces the attested figure exactly. Numbers in `code spans`
+(dates, versions, ports, commit hashes, identifiers) are outside the register by design.
 
 ## Appendix B — receipts
 

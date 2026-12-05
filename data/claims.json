@@ -238,7 +238,7 @@
   },
   {
    "id": "c13-with-tests:gitf.tests",
-   "text": "93 of those 111 commits modify test files in the same commit (58 touch a\nservice module, 30 a route module, 10 a host script), which is the standard's own rule being\nfollowed rather than asserted.",
+   "text": "93 of those 111 commits modify test files in the same commit (58 touch a\nservice module, 30 a route module), which is the standard's own rule being\nfollowed rather than asserted.",
    "metrics": [
     "gitf.tests"
    ],
@@ -249,7 +249,7 @@
   },
   {
    "id": "c13-with-tests:git.citing",
-   "text": "93 of those 111 commits modify test files in the same commit (58 touch a\nservice module, 30 a route module, 10 a host script), which is the standard's own rule being\nfollowed rather than asserted.",
+   "text": "93 of those 111 commits modify test files in the same commit (58 touch a\nservice module, 30 a route module), which is the standard's own rule being\nfollowed rather than asserted.",
    "metrics": [
     "git.citing"
    ],
