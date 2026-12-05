@@ -216,7 +216,7 @@
   },
   {
    "id": "c12-attribution:git.citing",
-   "text": "111 of 409 commits \u2014 27 percent \u2014 state in their message that they come from the review\nmachinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the\nnightly scan.",
+   "text": "111 of 409 commits, 27 percent, state in their message that they come from the review\nmachinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the\nnightly scan.",
    "metrics": [
     "git.citing"
    ],
@@ -227,7 +227,7 @@
   },
   {
    "id": "c12-attribution:git.total",
-   "text": "111 of 409 commits \u2014 27 percent \u2014 state in their message that they come from the review\nmachinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the\nnightly scan.",
+   "text": "111 of 409 commits, 27 percent, state in their message that they come from the review\nmachinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the\nnightly scan.",
    "metrics": [
     "git.total"
    ],

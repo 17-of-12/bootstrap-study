@@ -8,7 +8,7 @@ agents, and of the machinery that kept the code from rotting while they did it. 
 to be checkable, within a boundary stated plainly: every load-bearing number in this document is
 registered in `data/` against a receipt, and `research-gate` checks that each one equals the
 derivation recorded beside it and that the receipt still hashes to what was registered. It does
-not re-read the evidence and re-derive the numbers independently — that is the gap named in the
+not re-read the evidence and re-derive the numbers independently: that is the gap named in the
 README and in Appendix A, and the `commit-files` aggregates are the case where it bites. Numbers
 that exist only for readability (dates, versions, ports, commit ids) are written in `code spans`
 and are not claims. Quoted messages are verbatim, including their spelling; profanity is masked with asterisks
@@ -39,7 +39,7 @@ The short version: the agents wrote almost all of the code, and the standards he
 an agent remembered them but because a test failed when it forgot. A function that grows past
 its budget turns a green suite red, and a red suite stops the deploy. The nightly review is
 what finds the things no test was watching for yet. Most of its findings were repaired in the same
-commit or the next, and most were then not reported again — which is where the evidence stops:
+commit or the next, and most were then not reported again, which is where the evidence stops:
 non-recurrence is what the loop observed, not a proof that the defect became impossible. Section
 6.1 sets out why those are different claims.
 
@@ -49,12 +49,12 @@ non-recurrence is what the loop observed, not a proof that the defect became imp
 
 Two hosts, both rented, doing two different jobs.
 
-**The webhost/mailhost** — `mailhost.example`, `Debian 13` (trixie), 4 vCPU, 7.8 GiB RAM.
+**The webhost/mailhost**: `mailhost.example`, `Debian 13` (trixie), 4 vCPU, 7.8 GiB RAM.
 It serves the marketing site, the customer portal, the blog, the meeting platform, the CRM and
 the mail for the business. At the end of the study it runs 26 containers and 9 systemd
 units of its own.
 
-**The controller** — the workstation where pi-dispatch runs the agents. Every dispatch in this
+**The controller**: the workstation where pi-dispatch runs the agents. Every dispatch in this
 document was launched from there, wrote to the project repo over NFS, and deployed over SSH.
 
 The public surface at the end of the study:
@@ -89,8 +89,8 @@ route module:
 Mail is Mailcow, and it is not decorative: the ticket system reads and writes it over IMAP and
 SMTP, meeting invites leave through it as RFC 5545 attachments, guest links and follow-ups are
 sent from it, and the DMARC aggregate reports arrive at it. The portal's first real failure on
-this axis was a sender-address rejection — `553 5.7.1 <no-reply@17of12.com>: Sender address
-rejected: not owned by user support@17of12.com` — which is exactly the class of defect you get
+this axis was a sender-address rejection, `553 5.7.1 <no-reply@17of12.com>: Sender address
+rejected: not owned by user support@17of12.com`, which is exactly the class of defect you get
 when one system's assumption about another system's identity is never tested.
 
 ### 2.2 The meeting platform
@@ -100,7 +100,7 @@ plainly shows what the agents were good at and where they failed.
 
 It is stock Jitsi installed natively, not in Docker: `prosody`, `jicofo`,
 `jitsi-videobridge2`, `coturn`, `nginx` behind Caddy, plus custom pieces written for this
-business — a Prosody plugin enforcing a lobby until a host arrives, a wrapper that mints join
+business: a Prosody plugin enforcing a lobby until a host arrives, a wrapper that mints join
 tokens on click rather than putting them in an email, a bot observer that records attendance
 and a dominant-speaker timeline, and a live transcription path built on a patched Jitsi Media
 Recorder image.
@@ -116,7 +116,7 @@ admit them. Recording starts when the first guest is admitted and stops when the
 ## 3. Method: what an agent dispatch actually is
 
 The unit of work is a **dispatch**: one prompt, one working directory, one model, one wall-clock
-budget, one report at the end. The dispatches were grouped into **bundles** — a bundle is a
+budget, one report at the end. The dispatches were grouped into **bundles**: a bundle is a
 feature slice small enough to finish inside one context window, and the operator's standing rule
 was one bundle per session.
 
@@ -126,7 +126,7 @@ Three properties of this setup matter for the code-quality argument:
 to run on a dirty `portal/` subtree, it runs the full suite, and it fails the deploy on the first
 red test. An agent that believes it is finished and is wrong gets an error, not applause.
 
-**Work is designed to be interrupted.** Agents hit their caps constantly — a 90-minute hard
+**Work is designed to be interrupted.** Agents hit their caps constantly: a 90-minute hard
 cap, 1-hour and 2-hour task timeouts, and a 48-hour wake mechanism for long jobs. The
 response was structural: chunked commits, a "NEXT RUN CHECKLIST" handed back at the end of a
 budget-boxed run, and a salvage discipline that starts by reading the work tree rather than
@@ -176,7 +176,7 @@ function out of the source, so a helper cannot be hidden by re-indenting, and ea
 the same commit as the split it protects. When a later change pushed `createMeeting` back over the
 budget, the guard failed, the deploy refused, and the fix commit says so in its own message.
 
-Contracts between processes are pinned on both sides — writer fixture to reader parse, and reader
+Contracts between processes are pinned on both sides, writer fixture to reader parse, and reader
 behaviour on the missing or corrupt variant. Tests that exercise a Python hook from JavaScript do it
 by executing the real script, not a stub.
 
@@ -207,7 +207,7 @@ portal/src/services/meetings.js         (docker exec 17of12-portal md5sum)
 attendee-name-rules.json                 on the worker host vs on the webhost
 ```
 
-A mismatch is a finding, and the scan is explicitly forbidden from fixing it — "do NOT auto-sync".
+A mismatch is a finding, and the scan is explicitly forbidden from fixing it: "do NOT auto-sync".
 Drift is information; the decision to change production stays with a person or a fix dispatch.
 
 ### 3.4 The review loop, as data
@@ -241,7 +241,7 @@ is why the numbers in section 6 can be a rate rather than a total.
 
 Detection-to-fix is a join, not an assertion: for each signature, the first later commit that
 touches the same file and addresses the same category. Both sides of that join are published in
-`evidence/` — the review rows and the full commit log — so a reader can re-run it.
+`evidence/`: the review rows and the full commit log, so a reader can re-run it.
 
 ### 3.6 The prompt, in the operator's own words
 
@@ -260,7 +260,7 @@ convention, and it ends by inviting objection rather than assent:
 > from support/moderation/help/posting content. The todo format should be in the KB. Questions for
 > me? Suggestions or ideas before we get started? We can whiteboard for a few minutes if you like
 
-The quality-gate prompt, same evening. This is where the visual review loop came from — an
+The quality-gate prompt, same evening. This is where the visual review loop came from, an
 instruction to use one model to generate and another to judge, and to keep iterating:
 
 > When you are finished with all the building, make sure an agent drives the pages with playwright
@@ -268,7 +268,7 @@ instruction to use one model to generate and another to judge, and to keep itera
 > until it meets our standards, for the polish pass.
 
 The autonomy grant, minutes later. Note that it grants deployment authority and sets a single
-condition for interruption — a question, not an approval:
+condition for interruption: a question, not an approval:
 
 > build the rest of the bundles one after another, as the agents come back. no need for deployment
 > approval, unless you need a question answered. if you need a question answered, gotify me. do as
@@ -319,7 +319,7 @@ The reply, one minute later:
 
 Three things followed. The metric was withdrawn from the claim. Live captions were then actually
 built, and measured on the real path rather than borrowed from a neighbour. And the operator's
-phrasing — a customer reading a feature table — became the standard for every later metric.
+phrasing: a customer reading a feature table, became the standard for every later metric.
 
 **The feature that was not there.** Asked how to change an admin password, the agent answered:
 
@@ -343,8 +343,8 @@ operator asks what a user would do, the agent checks its own claim, and the clai
 > never be narrated without the dispatch behind it.
 
 This is the failure mode the whole gate structure is built against: a confident sentence about a
-system, with no command behind it. The operator's standing rule — a claim without output is a claim,
-not a fact — is what turns that into a finding rather than a feature.
+system, with no command behind it. The operator's standing rule: a claim without output is a claim,
+not a fact, is what turns that into a finding rather than a feature.
 
 **The terse audit.** The shortest useful message in the record is five words, sent after the agent
 said it had verified something:
@@ -388,7 +388,7 @@ drew, and the frame is visible in every prompt quoted above.
 | `2026-12-04` | 1,134 tests green; 73 nightly reviews completed |
 
 The shape is worth noting. Almost all of the feature surface was live within the first 15
-days. The remaining 50 days are not new features — they are the estate being made
+days. The remaining 50 days are not new features, they are the estate being made
 maintainable: splitting god objects, deleting leaked internals, closing duplicated helper
 bodies, and pinning each of those with a test that fails the next time it happens.
 
@@ -396,44 +396,44 @@ bodies, and pinning each of those with a test that fails the next time it happen
 
 ## 5. How the standard is enforced
 
-`portal/CODING_STANDARDS.md` is a real document — naming, module boundaries, error handling,
+`portal/CODING_STANDARDS.md` is a real document, naming, module boundaries, error handling,
 logging, a single env-knob table per process, an inter-process contract inventory numbered
 `C1`–`C17`, test requirements, and deploy invariants. A document alone would have changed
 nothing. What changed behaviour is that each rule with a budget has a test with a failing
 threshold.
 
-**Gate 1 — clean tree.** `deploy.sh` refuses to run if `git status --porcelain -- portal/` is
+**Gate 1: clean tree.** `deploy.sh` refuses to run if `git status --porcelain -- portal/` is
 non-empty. Uncommitted work cannot reach production by accident, and it cannot be deployed
 "just to check" either.
 
-**Gate 2 — the full suite.** Not targeted tests, not "no new failures": zero failures, all of
+**Gate 2: the full suite.** Not targeted tests, not "no new failures": zero failures, all of
 `portal/tests/`, before commit or deploy.
 
-**Gate 3 — span guards.** Ten test files pin function-length budgets directly. `long_function`
+**Gate 3: span guards.** Ten test files pin function-length budgets directly. `long_function`
 is the second-largest finding class in the study (65 findings) precisely because the guard
 comes first and the review confirms it: a commit that pushes a function past 80 raw lines
 turns the suite red. When `createMeeting` drifted to 86 lines, the span guard went red and the
-commit message says so — the fix was required to unblock deploys, not to satisfy a reviewer.
+commit message says so: the fix was required to unblock deploys, not to satisfy a reviewer.
 
-**Gate 4 — contract tests on both sides.** The `C1`–`C17` inventory is pinned by tests that
+**Gate 4: contract tests on both sides.** The `C1`–`C17` inventory is pinned by tests that
 exercise the writer and the reader, including JS tests that exec the real Python hook scripts.
 A contract change that only updates one side fails.
 
-**Gate 5 — deploy drift.** The nightly scan compares `md5` of the deployed copy of every hook,
+**Gate 5: deploy drift.** The nightly scan compares `md5` of the deployed copy of every hook,
 worker and large service module against the repo. Drift is a finding, and the scan is forbidden
-from syncing it — a human or a fix dispatch decides.
+from syncing it: a human or a fix dispatch decides.
 
-**Gate 6 — the design spec as an API.** The public site has a written specification whose
+**Gate 6: the design spec as an API.** The public site has a written specification whose
 headings the visual-audit tool selects by exact string match, so renaming a heading silently
 removes rules from the audit. A test pins the mapping. Design conformance is therefore not a
 matter of taste in review; it is a section lookup and a screenshot comparison.
 
-**Gate 7 — the nightly review.** A read-only auditor runs every night: repo state, every test
+**Gate 7: the nightly review.** A read-only auditor runs every night: repo state, every test
 suite, deploy drift, a mechanical subset of the contract inventory, production baseline,
-`/tmp` hygiene and pipeline logs. It may write exactly one file — its own results JSON — and is
+`/tmp` hygiene and pipeline logs. It may write exactly one file, its own results JSON, and is
 told never to write into the project repo. It files investigations rather than fixes.
 
-**Gate 8 — false positives age.** A finding suppressed as a false positive has an expiry. When
+**Gate 8: false positives age.** A finding suppressed as a false positive has an expiry. When
 one goes stale the review reports it (`whitelist_stale`, 12 findings). Suppression is a loan,
 not a gift.
 
@@ -476,7 +476,7 @@ wrong. That is what the operator and the visual audits are for.
 ### 6.1 Does the loop close?
 
 Of 262 distinct findings, 224 appeared exactly once. The same signature was not raised again in
-the 38 nights of review that followed — whether because it was fixed, or for one of the reasons
+the 38 nights of review that followed, whether because it was fixed, or for one of the reasons
 below.
 
 That is a statement about recurrence, and it is all it is. Non-recurrence is *consistent with* a
@@ -492,7 +492,7 @@ matched fixes landed on the same day or the next. The longest tail is 11 days an
 boundary defect in a low-traffic module.
 
 What recurs is instructive. The five-time offenders are three helper bodies duplicated inside a
-test harness — a file nobody's feature work touches, so the finding was raised repeatedly until
+test harness: a file nobody's feature work touches, so the finding was raised repeatedly until
 someone cleaned it up. The rest of the recurring set is the review's own whitelist lint. In other
 words, repetition is a signal of low-attention files, not of failed fixes.
 
@@ -505,7 +505,7 @@ back.
 
 | # | defect | how it surfaced | fix |
 |---|---|---|---|
-| 1 | `?sort=replies` returned `500 no such column: pcount` — the query ordered by a column that did not exist | nightly review, `logic_bug` | order by the `post_count` alias; a regression test pins replies, pinned and default ordering |
+| 1 | `?sort=replies` returned `500 no such column: pcount`: the query ordered by a column that did not exist | nightly review, `logic_bug` | order by the `post_count` alias; a regression test pins replies, pinned and default ordering |
 | 2 | a customer could reply to, and replay, a message staff had hidden | nightly review, `logic_bug` | visibility is checked before every reply and every idempotent replay, returning the same no-oracle 404; tests pin customer 404, admin 201, post-unhide 201 |
 | 3 | an SVG upload was a stored cross-site scripting vector | nightly review, `xss` | uploads are content-typed and served with a restrictive type; regression test in the mobile/security suite |
 | 4 | `muteUser`/`banUser` stored scope `all` whatever scope was requested, while the audit log recorded the requested one | nightly review, `logic_bug` | the requested scope is persisted and audited identically; a test pins persistence, upsert and audit agreement |
@@ -565,7 +565,7 @@ were five real defects and three bad tests.
 
 **A standard that was enforced by a fix, twice.** The span guard on `createMeeting` went red
 after an unrelated change pushed it to 86 lines. It blocked the deploy until it was fixed. That
-is the system working, and it is also the system costing time — a rule with a hard threshold
+is the system working, and it is also the system costing time: a rule with a hard threshold
 takes real work to satisfy, and the estimate "this is a small change" was wrong.
 
 ### 8.1 Authority and verification failure
@@ -575,8 +575,8 @@ directly undermines the claim this study makes about gates. It happened after th
 written, on the first attempt to publish it, and it is documented here rather than quietly fixed
 because the mechanism was a published artifact.
 
-A reviewer of the repository found that the exporter — `bin/export-public.py`, the file whose entire
-job was to remove private values — carried those values in its own substitution list, including
+A reviewer of the repository found that the exporter, `bin/export-public.py`, the file whose entire
+job was to remove private values, carried those values in its own substitution list, including
 three customer mailbox addresses. The hygiene registry beside it named the operator's private
 domain and account in its forbid patterns. Both were published. The tool that enforced privacy was
 the disclosure.
@@ -608,7 +608,7 @@ list but a narrower authority: a token that cannot delete a repository does not 
 remember that it should not.
 
 The record of what the same app can do, and what a scoped token can and cannot do, is in
-`fleet-filter/gh.md` §2a–§2d. It is kept as a correction — the wrong claim beside the right one —
+`fleet-filter/gh.md` §2a–§2d. It is kept as a correction: the wrong claim beside the right one,
 because a correction that deletes its own history is indistinguishable from a claim that was never
 tested.
 
@@ -616,7 +616,7 @@ tested.
 
 ## 9. The autonomous improvement record
 
-111 of 409 commits — 27 percent — state in their message that they come from the review
+111 of 409 commits, 27 percent, state in their message that they come from the review
 machinery: 61 cite `code-audit`, 48 cite a `code-review` category, and 2 cite only the
 nightly scan. 93 of those 111 commits modify test files in the same commit (58 touch a
 service module, 30 a route module), which is the standard's own rule being
@@ -625,7 +625,7 @@ followed rather than asserted.
 Those file-level counts are attested, not derived: they were produced once by a script that is not
 in this tree, and the rule now published in `bin/recount-commit-files.py` returns `110` or `121`
 review-associated commits depending on whether message bodies are included, and `92` or `101`
-touching tests — the numbers the script prints, written as code because the publication cannot
+touching tests: the numbers the script prints, written as code because the publication cannot
 re-derive the file-level variant without a checkout. The `111` and `93` sit inside those ranges.
 Nothing else in this study depends on which variant is right: the argument is that a quarter to a
 third of commits are the review machinery's work, not that the fraction is `27.1` percent rather
@@ -665,7 +665,7 @@ person set the standards, wrote the detectors, triaged the ambiguous findings an
 product decisions. The agents produced, checked and repaired the code within that frame.
 
 **It does not show** that the review detector set is complete. It has 14 categories and 4 of
-them produce most findings. A defect class with no detector is invisible to this whole account —
+them produce most findings. A defect class with no detector is invisible to this whole account,
 the client-bundle failure in section 8 was one, and it was found by a human pasting a console
 error.
 
@@ -679,7 +679,7 @@ small enough for the whole test suite to run in seconds. The numbers are real fo
 They are not a benchmark for agentic software engineering in general.
 
 **It does not show what human supervision cost, and the follow-up should.** Operator interaction
-with this estate — measured as turns in the controller's chat store — fell from roughly `240` per
+with this estate, measured as turns in the controller's chat store, fell from roughly `240` per
 week during the build phase to roughly `90` per week afterwards, while commit volume peaked at
 `153` in the transition week. The series is real and the decomposition is unambiguous: almost every
 operator turn in the store belongs to a conversation about this estate, so the fall is not attention
@@ -688,7 +688,7 @@ moving to another project inside the same record.
 The operator's account, offered here as testimony rather than as measurement: the fall reflects a
 change in working mode, not a reduced need for oversight. After the build phase the daily operation
 of the site was handed over, and anything that needed doing became at most a single chat request.
-Both readings — less supervision needed, and less collaboration happening — produce the same curve,
+Both readings, less supervision needed, and less collaboration happening, produce the same curve,
 and the store cannot separate them. It cannot even measure effort in either reading: one request
 that triggers a three-hour autonomous run costs a single turn, while an afternoon of working
 alongside the agent costs fifty. Turn count measures the *shape* of the relationship, not its price.
@@ -711,19 +711,19 @@ not, and the study takes no position on whether it should be.
 
 The fourth mode is absent, and the absence is visible in section 8: the outage narrative begins with
 the operator noticing that the site was down. **This estate's autonomy is bounded by its sensors, not
-by its actuators.** It can already act — fix, test, deploy, restart — better than it can notice. The
+by its actuators.** It can already act, fix, test, deploy, restart, better than it can notice. The
 detector set looks at source code; nothing looks at the running service, the mail queue, or whether a
 customer can book a call. A delegated estate whose failures are still discovered by its owner is
 hands-off and self-repairing, but not autonomous, and the distance between those words is the subject
 of the follow-up.
 
-The smallest change that would close it is not a new capability. It is a runtime sensor — a
-synthetic customer journey that fails the way a customer fails — feeding findings into the queue the
+The smallest change that would close it is not a new capability. It is a runtime sensor, a
+synthetic customer journey that fails the way a customer fails, feeding findings into the queue the
 nightly review already uses. The repair loop is built and works. The queue is the same. Only the
 detector is missing.
 
 Making it a measurement needs two things the estate does not record: a wall-clock field per run and
-per operator session, and a `first_detector` field on every incident — agent or human. The second is
+per operator session, and a `first_detector` field on every incident, agent or human. The second is
 the one that decides whether the third mode has been reached, because an estate that finds its own
 outages needs no request to begin work. Both must be captured as the work happens; a message count
 cannot be converted into effort after the fact, and a study that reports a decline it cannot
@@ -731,13 +731,13 @@ attribute has repeated the error section 6.1 exists to prevent.
 
 ---
 
-## Appendix A — measurement register
+## Appendix A, measurement register
 
 Every number above is registered in `data/measurements.json` with a derivation over the `raw`
 fields stored beside it, and a receipt whose sha256 is recorded. `research-gate check` recomputes
 each derivation from those stored fields and fails if this document and the register disagree; the
 provenance layer fails if a receipt's bytes have changed. What it does not do is re-read the receipt
-and derive the numbers from it a second time — so a transcription error between evidence and `raw`
+and derive the numbers from it a second time, so a transcription error between evidence and `raw`
 is invisible to the gate, and that limitation is stated in the README rather than left to be
 discovered.
 
@@ -747,7 +747,7 @@ rule (`bin/recount-commit-files.py`) returns two different counts depending on w
 bodies are included, and neither reproduces the attested figure exactly. Numbers in `code spans`
 (dates, versions, ports, commit hashes, identifiers) are outside the register by design.
 
-## Appendix B — receipts
+## Appendix B, receipts
 
 | receipt | what it is | source |
 |---|---|---|
@@ -760,7 +760,7 @@ bodies are included, and neither reproduces the attested figure exactly. Numbers
 | `live-endpoints.txt` | HTTP status for each public host | the public internet |
 | `nightly-scan.json` | the last 30 nightly platform scans with verdicts and suite counts | pi-dispatch data directory |
 
-## Appendix C — reproducing the numbers
+## Appendix C, reproducing the numbers
 
 ```
 research-gate check docs/bootstrap-study      # re-derives every registered number
@@ -768,4 +768,4 @@ research-gate report docs/bootstrap-study     # the same, per layer, with covera
 ```
 
 The receipts are copies, not links. If the production database changes tomorrow, this study's
-numbers do not change with it — which is the point of a receipt.
+numbers do not change with it, which is the point of a receipt.

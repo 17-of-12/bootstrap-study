@@ -1,7 +1,7 @@
 # Changelog
 
 This repository is a living publication, not a frozen one. A tag marks the text a reader or a
-reviewer looked at; the tip keeps moving. That is the whole reason for using git here — the tag does
+reviewer looked at; the tip keeps moving. That is the whole reason for using git here: the tag does
 the freezing, per version, on demand, and does not require the document to stop changing.
 
 Two rules, and they are the only ones:
@@ -13,7 +13,7 @@ Two rules, and they are the only ones:
    and new evidence land as ordinary commits. Numbers moving, a claim being withdrawn, or a
    correction to something already published get a version.
 
-## v2.4 — 2026-12-05
+## v2.4, 2026-12-05
 
 The operator corrected v2.3, and v2.3 was wrong. It listed self-initiating operation as "never, so
 far". The nightly review *is* self-initiating: it starts work nobody requested, inspects the code
@@ -30,23 +30,23 @@ The closing observation is the follow-up's first task: the smallest change is no
 but a runtime sensor feeding the queue the nightly review already uses. Same queue, same repair loop,
 one missing detector.
 
-## v2.3 — 2026-12-05
+## v2.3, 2026-12-05
 
 The operator corrected the reading of the turn series, and the correction is in the text: the fall
-reflects a change in working mode — the daily operation of the site was handed over, and anything
-that needed doing became at most a single chat request — not a reduced need for oversight. Both
+reflects a change in working mode: the daily operation of the site was handed over, and anything
+that needed doing became at most a single chat request, not a reduced need for oversight. Both
 readings produce the same curve and the store separates neither.
 
 The section now also names the shape of the thing, which is more useful than the curve: paired
 construction (the build phase), delegated operation (the estate now), and self-initiating operation
 (never so far). The third mode is the one the study has no evidence for, and the absence shows up in
-section 8 — the outage narrative begins with the operator noticing. A delegated estate whose
+section 8: the outage narrative begins with the operator noticing. A delegated estate whose
 failures are still found by its owner is hands-off, not autonomous.
 
 Two fields would turn this into a measurement: wall-clock per run and per session, and
 `first_detector` on every incident. The second decides whether the third mode has been reached.
 
-## v2.2 — 2026-12-05
+## v2.2, 2026-12-05
 
 Section 10 gains the one gap the reviews kept returning to: what human supervision cost. It states
 the measurement that exists (operator turns in the controller's chat store, roughly `240` per week
@@ -63,18 +63,18 @@ the same rule as section 6.1, applied to the operator instead of the defect.
 No numbers were added to the register: the figures are code-spanned because the publication cannot
 derive them from shipped evidence.
 
-## v2.1 — 2026-12-05
+## v2.1, 2026-12-05
 
 The published README still claimed the study's numbers were "re-derived on every check". They are
 not: the gate recomputes the derivation recorded beside each number and confirms the receipt hash,
 which is a weaker guarantee than re-reading the evidence. The correction had been made in `README.md`
-in the source tree, which the exporter never reads — the published README is generated from a
+in the source tree, which the exporter never reads: the published README is generated from a
 template inside `bin/export-public.py`. Fixed where the duplication lives, and the README now carries
 the capability table rather than a sentence asserting the stronger claim.
 
 No numbers changed.
 
-## v2 — 2026-12-05
+## v2, 2026-12-05
 
 The first revision that survives review, and the one that closes the original disclosure.
 
@@ -89,7 +89,7 @@ The first revision that survives review, and the one that closes the original di
 - **Provenance.** The three commit-attribution aggregates are marked *attested* rather than derived,
   and `bin/recount-commit-files.py` publishes the rule. It does not reproduce them: 110 or 121
   review-associated commits depending on whether message bodies are counted, and 92 or 101 touching
-  tests, against a published 111 and 93. The ten-script figure is withdrawn — the rule reproduces it
+  tests, against a published 111 and 93. The ten-script figure is withdrawn: the rule reproduces it
   under no variant.
 - **Section 8.1.** The publication incident, recorded as its own failure class: the sanitizer that
   published its own redaction dictionary, the force-push that left the commit readable by SHA, the
