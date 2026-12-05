@@ -678,6 +678,23 @@ joining the call, which is not automatable and was not automated.
 small enough for the whole test suite to run in seconds. The numbers are real for this estate.
 They are not a benchmark for agentic software engineering in general.
 
+**It does not show what human supervision cost, and the follow-up should.** Operator interaction
+with this estate — measured as turns in the controller's chat store — fell from roughly `240` per
+week during the build phase to roughly `90` per week afterwards, while commit volume peaked at
+`153` in the transition week. The series is real and the decomposition is unambiguous: almost every
+operator turn in the store belongs to a conversation about this estate, so the fall is not attention
+moving to another project inside the same record. It does not follow that supervision became
+unnecessary. The decline begins exactly when the largest build phase ends, the store records no
+durations, and substantial work in the same weeks — including the four review rounds that produced
+this revision — happened in sessions the store does not contain. The honest reading is that
+interaction fell and the cause cannot be separated from project scope with what was recorded, so
+this study makes no claim about human hours or cost.
+
+Making that claim needs a wall-clock field per run and per operator session, recorded as the work
+happens. That is the first change to make before the next window, because a message count cannot be
+converted into effort after the fact, and a study that reports a decline it cannot attribute has
+repeated the error section 6.1 exists to prevent.
+
 ---
 
 ## Appendix A — measurement register

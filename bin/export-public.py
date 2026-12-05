@@ -224,6 +224,9 @@ def export() -> None:
     # The rule behind the commit-attribution aggregates. Without it in the tree those numbers are
     # assertions; with it they are a measurement whose sensitivity a reader can check.
     shutil.copy2(ROOT / "bin" / "recount-commit-files.py", PUB / "bin" / "recount-commit-files.py")
+    # The correction record. This repository is a living publication: a tag marks the text a reader
+    # looked at, and the changelog says what moved since.
+    shutil.copy2(ROOT / "CHANGELOG.md", PUB / "CHANGELOG.md")
     shutil.copy2(ROOT / "LICENSE", PUB / "LICENSE")
     shutil.copy2(ROOT / "NOTICE", PUB / "NOTICE")
     (PUB / "README.md").write_text(PUBLIC_README)

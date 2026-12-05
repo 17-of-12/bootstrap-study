@@ -13,6 +13,23 @@ Two rules, and they are the only ones:
    and new evidence land as ordinary commits. Numbers moving, a claim being withdrawn, or a
    correction to something already published get a version.
 
+## v2.2 — 2026-12-05
+
+Section 10 gains the one gap the reviews kept returning to: what human supervision cost. It states
+the measurement that exists (operator turns in the controller's chat store, roughly `240` per week
+during the build phase, roughly `90` afterwards, with commits peaking at `153` in the transition
+week), states that the fall is not explainable as attention moving elsewhere inside the same record,
+and states why it still does not support a claim: the decline coincides with the end of the largest
+build phase, the store records no durations, and significant work happened in sessions it does not
+contain.
+
+Written as a limitation and a handoff rather than a result. The follow-up needs a wall-clock field
+recorded as the work happens; a message count cannot be converted into effort afterwards. This is
+the same rule as section 6.1, applied to the operator instead of the defect.
+
+No numbers were added to the register: the figures are code-spanned because the publication cannot
+derive them from shipped evidence.
+
 ## v2.1 — 2026-12-05
 
 The published README still claimed the study's numbers were "re-derived on every check". They are
