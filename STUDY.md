@@ -693,19 +693,34 @@ and the store cannot separate them. It cannot even measure effort in either read
 that triggers a three-hour autonomous run costs a single turn, while an afternoon of working
 alongside the agent costs fifty. Turn count measures the *shape* of the relationship, not its price.
 
-What that shape is can be named, and it is the more useful finding. Three modes appear across the
-window, and only the first two are in the data at all:
+What that shape is can be named, and naming it precisely is the more useful finding. There are four
+modes across the window, and the split between the last two is the whole point:
 
-| mode | who initiates | when |
-|---|---|---|
-| paired construction | the operator, continuously | the build phase, `2026-09` to `2026-10` |
-| delegated operation | the operator, occasionally | after the handover; the estate is here now |
-| self-initiating operation | the estate | never, so far |
+| mode | who initiates | what it acts on | when |
+|---|---|---|---|
+| paired construction | the operator, continuously | code, features, content | build phase, `2026-09` to `2026-10` |
+| delegated operation | the operator, on request | features and content | after the handover; the estate is here now |
+| scheduled self-repair | the review machinery, nightly | source code against the standards | from `2026-10` onward, throughout |
+| event-driven self-repair | the estate, on a health signal | the running service | not yet |
 
-The third mode is the one this study has no evidence for, and the absence is visible in section 8:
-the outage narrative begins with the operator noticing that the site was down. A delegated estate
-whose failures are still discovered by its owner is hands-off, not autonomous, and the difference
-between those words is the subject of the follow-up.
+The third mode is real and is the study's main subject: a nightly job inspects the code against the
+written standards, files what it finds, and repairs what it is allowed to repair, with no request
+from the operator. What the operator decides is *what the software should be*, not *whether the
+software is well built*. Autonomy over the artifact is established; autonomy over the requirement is
+not, and the study takes no position on whether it should be.
+
+The fourth mode is absent, and the absence is visible in section 8: the outage narrative begins with
+the operator noticing that the site was down. **This estate's autonomy is bounded by its sensors, not
+by its actuators.** It can already act — fix, test, deploy, restart — better than it can notice. The
+detector set looks at source code; nothing looks at the running service, the mail queue, or whether a
+customer can book a call. A delegated estate whose failures are still discovered by its owner is
+hands-off and self-repairing, but not autonomous, and the distance between those words is the subject
+of the follow-up.
+
+The smallest change that would close it is not a new capability. It is a runtime sensor — a
+synthetic customer journey that fails the way a customer fails — feeding findings into the queue the
+nightly review already uses. The repair loop is built and works. The queue is the same. Only the
+detector is missing.
 
 Making it a measurement needs two things the estate does not record: a wall-clock field per run and
 per operator session, and a `first_detector` field on every incident — agent or human. The second is

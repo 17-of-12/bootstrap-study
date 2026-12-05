@@ -13,6 +13,23 @@ Two rules, and they are the only ones:
    and new evidence land as ordinary commits. Numbers moving, a claim being withdrawn, or a
    correction to something already published get a version.
 
+## v2.4 — 2026-12-05
+
+The operator corrected v2.3, and v2.3 was wrong. It listed self-initiating operation as "never, so
+far". The nightly review *is* self-initiating: it starts work nobody requested, inspects the code
+against the written standards, files what it finds and repairs what it may. Autonomy over the
+artifact was established in `2026-10`; what is missing is autonomy over anything else.
+
+Section 10 now distinguishes four modes and, more importantly, names the boundary:
+**this estate's autonomy is bounded by its sensors, not by its actuators.** It can fix, test, deploy
+and restart better than it can notice. The detector set reads source code; nothing reads the running
+service, the mail queue, or whether a customer can complete a booking. That is why section 8's
+outage narrative opens with the operator noticing.
+
+The closing observation is the follow-up's first task: the smallest change is not a new capability
+but a runtime sensor feeding the queue the nightly review already uses. Same queue, same repair loop,
+one missing detector.
+
 ## v2.3 — 2026-12-05
 
 The operator corrected the reading of the turn series, and the correction is in the text: the fall
