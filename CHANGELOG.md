@@ -1,0 +1,58 @@
+# Changelog
+
+This repository is a living publication, not a frozen one. A tag marks the text a reader or a
+reviewer looked at; the tip keeps moving. That is the whole reason for using git here — the tag does
+the freezing, per version, on demand, and does not require the document to stop changing.
+
+Two rules, and they are the only ones:
+
+1. **History is append-only.** No force-push, no rebuilt repository, no parentless replacement commit.
+   `f293a1d` is parentless because it is the first commit of the current repository and rewriting it
+   again would destroy the record of the corrections that produced it; nothing after it is replaced.
+2. **A change that a reader could have relied on gets a tag and an entry here.** Wording, structure
+   and new evidence land as ordinary commits. Numbers moving, a claim being withdrawn, or a
+   correction to something already published get a version.
+
+## v2.1 — 2026-12-05
+
+The published README still claimed the study's numbers were "re-derived on every check". They are
+not: the gate recomputes the derivation recorded beside each number and confirms the receipt hash,
+which is a weaker guarantee than re-reading the evidence. The correction had been made in `README.md`
+in the source tree, which the exporter never reads — the published README is generated from a
+template inside `bin/export-public.py`. Fixed where the duplication lives, and the README now carries
+the capability table rather than a sentence asserting the stronger claim.
+
+No numbers changed.
+
+## v2 — 2026-12-05
+
+The first revision that survives review, and the one that closes the original disclosure.
+
+- **Hygiene.** The registry-as-disclosure hole is closed at the mechanism, not just at the
+  configuration: research-gate scans the registry it used to skip, blocks a release when a privacy
+  scan did not run (`UNAVAILABLE` is stamped strict per result while `Status.blocks_release` keeps its
+  global meaning), fails a private rule file that loads no usable rule, and accounts for every file
+  in the tree. No diagnostic prints source text.
+- **Non-recurrence.** Sections 1, 6.1 and 10 no longer present "the finding did not come back" as
+  evidence of repair. It is reported as what it is, with the four reasons a repair and a silence look
+  alike.
+- **Provenance.** The three commit-attribution aggregates are marked *attested* rather than derived,
+  and `bin/recount-commit-files.py` publishes the rule. It does not reproduce them: 110 or 121
+  review-associated commits depending on whether message bodies are counted, and 92 or 101 touching
+  tests, against a published 111 and 93. The ten-script figure is withdrawn — the rule reproduces it
+  under no variant.
+- **Section 8.1.** The publication incident, recorded as its own failure class: the sanitizer that
+  published its own redaction dictionary, the force-push that left the commit readable by SHA, the
+  repository deletion, and the inference from a `204` that the token held only `contents: write` when
+  it held `administration: write` on every repository in the organisation. Every technical step
+  worked. The failure was the agent's model of its own authority.
+
+`f293a1d` is the first commit of this repository. The version before it was deleted and recreated
+because its only commit carried customer mailbox addresses; the record of that decision is in
+`STUDY.md` §8.1 and in `fleet-filter/gh.md` §2a–§2d.
+
+## How to read this repository over time
+
+`git tag` lists the reviewed snapshots. `git log --oneline` is the correction record, and it is
+intended to be read: the paper's own argument is that the interesting artefact is the process that
+produced the code, and the same is true of the paper.
